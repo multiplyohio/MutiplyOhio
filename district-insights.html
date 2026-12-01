@@ -31,7 +31,7 @@ body{
 .hero{
     background:linear-gradient(135deg,#14395b,#2f6ca3);
     color:white;
-    padding:70px 30px;
+    padding:80px 30px;
 }
 
 .hero-content{
@@ -51,13 +51,33 @@ body{
 }
 
 .section{
-    margin-bottom:40px;
+    margin-bottom:50px;
 }
 
 .section-title{
     color:#14395b;
-    margin-bottom:20px;
     font-size:2rem;
+    margin-bottom:20px;
+}
+
+.metric-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.metric{
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.metric-number{
+    font-size:2rem;
+    font-weight:700;
+    color:#14395b;
 }
 
 .grid{
@@ -77,31 +97,13 @@ body{
     border-left:6px solid #2f6ca3;
 }
 
-.insight-banner{
+.executive{
     background:#14395b;
     color:white;
-    padding:35px;
-    border-radius:14px;
 }
 
-.metric-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-    gap:20px;
-}
-
-.metric{
-    background:white;
-    border-radius:14px;
-    padding:25px;
-    text-align:center;
-    box-shadow:0 4px 12px rgba(0,0,0,.08);
-}
-
-.metric-number{
-    font-size:2rem;
-    font-weight:700;
-    color:#14395b;
+.executive h2{
+    color:white;
 }
 
 footer{
@@ -114,7 +116,7 @@ footer{
 
 .button{
     display:inline-block;
-    margin-top:15px;
+    margin:8px;
     padding:12px 18px;
     background:#2f6ca3;
     color:white;
@@ -137,13 +139,12 @@ footer{
 
 <p>
 
-District Insights Dashboard
+Church & Community Insights Dashboard
 
 <br><br>
 
-Understanding major demographic trends,
-community opportunities,
-and ministry contexts across our showcase churches.
+Understanding mission fields, demographic change, ministry opportunities,
+and emerging church development across the district.
 
 </p>
 
@@ -155,18 +156,23 @@ and ministry contexts across our showcase churches.
 
 <section class="section">
 
-<div class="insight-banner">
+<div class="card executive">
 
 <h2>District-Level Executive Insight</h2>
 
 <p>
 
-The Great Miami River District contains a remarkable variety of ministry contexts.
+The Great Miami River District contains one of the most diverse ministry portfolios in West Ohio.
 
-From urban neighborhoods and university communities to affluent suburbs,
-regional ethnic ministries,
-and rapidly growing corridors,
-the district reflects many of the opportunities and challenges facing churches across Ohio.
+The district includes urban congregations, suburban churches,
+regional ethnic ministries, church plants,
+growth-corridor communities, and neighborhood-based congregations.
+
+Despite significant differences in context,
+several themes emerge consistently:
+leadership development, family discipleship,
+community engagement,
+and increasing populations of retirement-age adults.
 
 </p>
 
@@ -176,29 +182,63 @@ the district reflects many of the opportunities and challenges facing churches a
 
 <section class="section">
 
-<h2 class="section-title">Showcase Churches</h2>
+<h2 class="section-title">District Snapshot</h2>
 
 <div class="metric-grid">
 
 <div class="metric">
-<div class="metric-number">7</div>
-Showcase Churches
+
+<div class="metric-number">16</div>
+
+Churches Profiled
+
 </div>
 
 <div class="metric">
+
+<div class="metric-number">3</div>
+
+Regional Ethnic Ministries
+
+</div>
+
+<div class="metric">
+
 <div class="metric-number">4</div>
-Major Ministry Contexts
+
+New Church Development Efforts
+
 </div>
 
 <div class="metric">
-<div class="metric-number">1.7M+</div>
-Combined Population
+
+<div class="metric-number">Multiple</div>
+
+Community Contexts
+
 </div>
 
-<div class="metric">
-<div class="metric-number">Urban to Suburban</div>
-Community Range
 </div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">New Church Development</h2>
+
+<div class="card executive">
+
+<h2>Church Planting Momentum</h2>
+
+<p>
+
+The district includes several of the most significant new church development efforts in West Ohio.
+
+Summit UMC, Resurrection Mason UMC, and New Covenant UMC have all emerged within the past three years and are progressing toward chartering.
+
+Mosaic demonstrates the impact of a rapidly growing church plant bringing together diverse ethnic, generational, and socioeconomic backgrounds through discipleship, community engagement, and authentic relationships.
+
+</p>
 
 </div>
 
@@ -216,12 +256,13 @@ Community Range
 
 <p>
 
-Represented by Clifton UMC and Westwood UMC.
+Represented by Clifton UMC, Gaines UMC,
+New Vision UMC, Shiloh UMC, and Westwood UMC.
 
-Communities characterized by younger populations,
-higher mobility,
-strong neighborhood identity,
-and significant opportunities for relationship-based ministry.
+These mission fields emphasize relationships,
+belonging,
+neighborhood engagement,
+and community presence.
 
 </p>
 
@@ -233,12 +274,17 @@ and significant opportunities for relationship-based ministry.
 
 <p>
 
-Represented by Faith Community UMC, Mosaic Church and Epiphany UMC.
+Represented by Epiphany UMC,
+Faith Community UMC,
+Forest Chapel UMC,
+Friendship UMC,
+Christ Church Kettering,
+and Mosaic.
 
-Family-oriented communities marked by educational attainment,
-economic stability,
-leadership potential,
-and long-term community investment.
+These communities demonstrate strong family presence,
+educational attainment,
+community involvement,
+and increasing retirement-age populations.
 
 </p>
 
@@ -255,7 +301,9 @@ Represented by Summit UMC and Resurrection Mason UMC.
 Rapid population growth,
 family formation,
 and residential expansion create significant opportunities
-for congregational growth and discipleship.
+for discipleship,
+leadership development,
+and church planting.
 
 </p>
 
@@ -271,8 +319,7 @@ Represented by Cincinnati Korean-Madisonville UMC,
 First Fil-Am Church of Greater Dayton,
 and New Covenant UMC.
 
-These ministries serve broader cultural and regional communities,
-often extending far beyond the immediate neighborhood.
+These ministries serve broader cultural and regional communities whose relationships extend well beyond neighborhood boundaries.
 
 </p>
 
@@ -294,9 +341,9 @@ often extending far beyond the immediate neighborhood.
 
 <p>
 
-Significant opportunities exist in urban centers,
-higher education communities,
-and among emerging professionals.
+Clifton, Gaines,
+New Vision,
+and other urban communities reveal strong opportunities among young professionals and emerging leaders.
 
 </p>
 
@@ -308,7 +355,8 @@ and among emerging professionals.
 
 <p>
 
-Suburban and growth corridor communities reveal ongoing demand for family-centered discipleship pathways.
+Family households remain a dominant demographic characteristic throughout much of the district,
+especially within suburban and growth-corridor communities.
 
 </p>
 
@@ -316,11 +364,14 @@ Suburban and growth corridor communities reveal ongoing demand for family-center
 
 <div class="card accent-card">
 
-<h3>Leadership Development</h3>
+<h3>Intergenerational Ministry</h3>
 
 <p>
 
-Highly educated and professionally engaged populations create strong potential for leadership multiplication.
+Nearly every community studied reveals significant growth among retirement-age adults,
+creating opportunities for mentoring,
+caregiving support,
+and shared ministry across generations.
 
 </p>
 
@@ -332,10 +383,11 @@ Highly educated and professionally engaged populations create strong potential f
 
 <p>
 
-Across all contexts,
-residents increasingly value authentic relationships,
-local partnerships,
-and visible community impact.
+Many congregations already demonstrate strong engagement through recovery ministries,
+food support,
+wellness initiatives,
+community partnerships,
+and neighborhood care.
 
 </p>
 
@@ -357,9 +409,9 @@ and visible community impact.
 
 <p>
 
-How might churches engage younger generations through relationships,
-community,
-and meaningful conversations?
+How might congregations engage younger generations through authentic relationships,
+discipleship,
+and community-building opportunities?
 
 </p>
 
@@ -371,8 +423,8 @@ and meaningful conversations?
 
 <p>
 
-Many communities continue to grow.
-How can congregations connect with households arriving in their mission field?
+Several communities continue growing rapidly.
+How can churches build belonging among newly arriving households?
 
 </p>
 
@@ -384,8 +436,8 @@ How can congregations connect with households arriving in their mission field?
 
 <p>
 
-Many church websites describe programs well,
-but fewer communicate stories of transformation and community impact.
+Many congregations are making a significant community impact,
+but their stories are not always visible through their websites or communications.
 
 </p>
 
@@ -397,7 +449,7 @@ but fewer communicate stories of transformation and community impact.
 
 <p>
 
-How can churches build upon existing community relationships and ministry strengths?
+How can churches strengthen existing ministry strengths while responding to changing community realities?
 
 </p>
 
@@ -411,23 +463,46 @@ How can churches build upon existing community relationships and ministry streng
 
 <div class="card">
 
-<h2>Explore Church Profiles</h2>
+<h2>Church Profiles</h2>
 
 <p>
 
-View detailed community insights and ministry opportunities for each showcase church.
+Explore the detailed community profiles and website reviews.
 
 </p>
 
 <a class="button" href="clifton.html">Clifton UMC</a>
-<a class="button" href="epiphany.html">Epiphany UMC</a>
+
 <a class="button" href="faith-community.html">Faith Community UMC</a>
-<a class="button" href="mosaic.html">Mosaic</a>
-<a class="button" href="new-covenant.html">New Covenant UMC</a>
-<a class="button" href="resurrection-mason.html">Resurrection Mason UMC</a>
+
+<a class="button" href="forest-chapel.html">Forest Chapel UMC</a>
+
+<a class="button" href="friendship.html">Friendship UMC</a>
+
+<a class="button" href="gaines.html">Gaines UMC</a>
+
+<a class="button" href="korean-madisonville.html">Cincinnati Korean</a>
+
+<a class="button" href="fil-am-dayton.html">First Fil-Am</a>
+
+<a class="button" href="new-covenant.html">New Covenant</a>
+
+<a class="button" href="new-vision.html">New Vision</a>
+
+<a class="button" href="resurrection-mason.html">Resurrection Mason</a>
+
+<a class="button" href="shiloh.html">Shiloh UMC</a>
+
 <a class="button" href="summit.html">Summit UMC</a>
+
 <a class="button" href="westwood.html">Westwood UMC</a>
-    
+
+<a class="button" href="mosaic.html">Mosaic</a>
+
+<a class="button" href="epiphany.html">Epiphany UMC</a>
+
+<a class="button" href="christ-kettering.html">Christ Church Kettering</a>
+
 </div>
 
 </section>
@@ -440,7 +515,7 @@ Multiply Ohio Church & Community Insights
 
 <br>
 
-Great Miami River District Showcase
+Great Miami River District
 
 </footer>
 
