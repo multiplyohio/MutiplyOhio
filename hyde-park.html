@@ -1,64 +1,1326 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hyde Park UMC | Church &amp; Community Insights</title>
+
+<title>Hyde Park UMC | Church & Community Insights</title>
+
 <style>
-:root{--navy:#14395b;--blue:#2f6ca3;--light:#f5f7fa;--text:#333}
-*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--light);color:var(--text);line-height:1.65}
-.hero{background:linear-gradient(135deg,#14395b,#2f6ca3);color:#fff;padding:70px 30px}.hero-content,.container{max-width:1200px;margin:auto}.hero h1{font-size:clamp(2rem,5vw,3rem);margin:0 0 12px}.hero p{max-width:850px;font-size:1.15rem}.metadata{border-top:1px solid #ffffff55;margin-top:22px;padding-top:20px}.container{padding:40px 20px}.section{margin-bottom:40px}.section-title{color:var(--navy);font-size:2rem;margin-bottom:20px}.grid,.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}.metric,.card{background:white;border-radius:14px;padding:25px;box-shadow:0 4px 12px #00000012;color:var(--text)}.metric{text-align:center}.metric-number{font-size:2rem;font-weight:700;color:var(--navy)}.accent-card{border-left:6px solid var(--blue)}.executive{background:var(--navy);color:#fff}.executive h2{color:#fff}.card h3{color:var(--navy);margin-top:0}.score-row{padding:18px 0;border-bottom:1px solid #e2e8f0}.score-row:last-child{border-bottom:0}.score-header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}.score-label{font-weight:700}.score-rating{font-size:.88rem;color:var(--blue);font-weight:700}.bar{height:12px;border-radius:20px;background:#e1e7ee;overflow:hidden}.fill{height:100%;background:var(--blue);border-radius:20px}.score-description{margin:10px 0 0;color:#555;font-size:.95rem}.reflection{background:#edf5fb;border-left:6px solid var(--blue)}footer{background:var(--navy);color:#fff;text-align:center;padding:30px;margin-top:60px}a{color:#185f98}a:focus-visible{outline:3px solid #f2b84b;outline-offset:3px}
+
+:root{
+    --navy:#14395b;
+    --blue:#2f6ca3;
+    --light:#f5f7fa;
+    --white:#ffffff;
+    --text:#333333;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.6;
+}
+
+.hero{
+    background:linear-gradient(135deg,#14395b,#2f6ca3);
+    color:white;
+    padding:70px 30px;
+}
+
+.hero-content{
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    max-width:850px;
+    font-size:1.15rem;
+}
+
+.metadata{
+    margin-top:20px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.25);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.section{
+    margin-bottom:40px;
+}
+
+.section-title{
+    color:#14395b;
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+.metric{
+    background:white;
+    border-radius:14px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.metric-number{
+    font-size:2rem;
+    font-weight:700;
+    color:#14395b;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#14395b;
+    margin-top:0;
+}
+
+.accent-card{
+    border-left:6px solid #2f6ca3;
+}
+
+.executive{
+    background:#14395b;
+    color:white;
+}
+
+.executive h2{
+    color:white;
+}
+
+.score-row{
+    padding:18px 0;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.score-row:last-child{
+    border-bottom:none;
+}
+
+.score-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+.score-label{
+    font-weight:700;
+}
+
+.score-rating{
+    color:#2f6ca3;
+    font-size:.9rem;
+    font-weight:600;
+}
+
+.bar{
+    height:14px;
+    background:#e1e7ee;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    height:14px;
+    background:#2f6ca3;
+    border-radius:20px;
+}
+
+.score-description{
+    margin-top:10px;
+    margin-bottom:0;
+    font-size:.95rem;
+    color:#555555;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.reflection{
+    background:#edf5fb;
+    border-left:6px solid #2f6ca3;
+    padding:35px;
+    border-radius:14px;
+}
+
+.source-note{
+    font-size:.9rem;
+    color:#666666;
+    margin-top:15px;
+}
+
+footer{
+    background:#14395b;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+@media(max-width:600px){
+
+    .hero{
+        padding:45px 20px;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .section-title{
+        font-size:1.7rem;
+    }
+
+    .grid,
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .score-header{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+}
+
 </style>
+
 </head>
+
 <body>
-<section class="hero"><div class="hero-content">
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
 <h1>Hyde Park UMC</h1>
-<p>Embodying the hope and love of Jesus through worship, service, companionship, and ministry across Cincinnati neighborhoods.</p>
-<div class="metadata"><strong>Address:</strong> 1345 Grace Avenue, Cincinnati, Ohio 45208<br><strong>District:</strong> Great Miami River District<br><strong>Context:</strong> Affluent Urban / Established Neighborhood<br><strong>Church Type:</strong> Multicampus Congregation<br><strong>Additional Campus:</strong> Grace on Race Street, Over-the-Rhine<br><strong>Demographic Area:</strong> 2.5-Mile Radius around the Hyde Park campus</div>
-</div></section>
-<main class="container">
-<section class="section"><h2 class="section-title">Community Snapshot</h2><div class="grid"><div class="metric"><div class="metric-number">66,585</div>Residents</div><div class="metric"><div class="metric-number">37.89</div>Average Age</div><div class="metric"><div class="metric-number">$150,994</div>Average Household Income</div><div class="metric"><div class="metric-number">-0.71%</div>Projected Population Change, 2026–2031</div></div><p><small>Source: MissionInsite ExecutiveInsite, December 11, 2026. Figures describe the 2.5-mile Hyde Park study area, not the Over-the-Rhine campus.</small></p></section>
-<section class="section"><h2 class="section-title">Community Characteristics</h2><div class="grid">
-<div class="card accent-card"><h3>Exceptional Educational Attainment</h3><p>Among adults age 25 and older, 36.66% hold bachelor's degrees and 28.93% hold graduate or professional degrees, both substantially above Ohio averages.</p></div>
-<div class="card accent-card"><h3>Growing Middle-Life Population</h3><p>Adults ages 35–54 increase from 26.72% of residents in 2026 to a projected 32.52% in 2031.</p></div>
-<div class="card accent-card"><h3>Increasing School-Aged Population</h3><p>Children ages 5–17 are projected to rise from 13.48% to 16.96% of residents by 2031, with especially strong growth among younger elementary-aged children.</p></div>
-<div class="card accent-card"><h3>Professional &amp; Financial Capacity</h3><p>Professional specialty and managerial occupations are strongly represented. Average household income is $150,994, although financial resources vary significantly among households.</p></div>
-</div></section>
-<section class="section"><div class="card executive"><h2>Executive Insight</h2><p>Hyde Park UMC serves a highly educated and professionally engaged mission field where school-aged children and adults ages 35–54 are becoming larger shares of the population. These trends suggest opportunities for family discipleship, leadership development, mentoring, and community partnerships. The church's stated values of being Curious, Courageous, and Connected, together with its Grace on Race Street campus, create opportunities to connect faith, relationships, and service across different Cincinnati neighborhoods.</p></div></section>
-<section class="section"><div class="card accent-card"><h2>Multicampus Ministry &amp; Community Connections</h2><p>Hyde Park UMC describes itself as <strong>one church with two campuses and one shared mission</strong>. Grace on Race Street extends its presence into Over-the-Rhine through worship, service, and companionship.</p><p>This creates possibilities for shared learning, cross-neighborhood relationships, volunteer collaboration, and leadership development. <strong>The demographics on this page apply only to the Hyde Park campus.</strong> Over-the-Rhine should be studied separately before drawing conclusions about its surrounding community.</p></div></section>
-<section class="section"><div class="card"><h2>Understanding the Community</h2><p>The 2.5-mile study area is projected to decline slightly in total population, from 66,585 in 2026 to 66,110 in 2031. Household counts are also projected to decline modestly, while family households decline somewhat faster.</p><p>At the same time, the age profile is shifting. Adults ages 35–54 and school-aged children increase as shares of the population, while the 25–34 age group declines as a share. Retirement-age adults also increase modestly.</p><p>Family households with children are predominantly married-couple households (75.16% in 2026), while single-parent households account for 24.84%. These trends point toward opportunities for ministries serving families in different life stages and household structures.</p></div></section>
-<section class="section"><h2 class="section-title">Who Lives Nearby?</h2><div class="grid">
-<div class="card"><h3>Families with School-Aged Children</h3><p>Households navigating parenting, education, school activities, and family faith formation in a community with a growing school-aged share.</p></div>
-<div class="card"><h3>Middle-Life Adults</h3><p>Adults ages 35–54 balancing careers, family responsibilities, leadership, and community involvement.</p></div>
-<div class="card"><h3>Professionals &amp; Community Leaders</h3><p>Residents in management, professional, and other leadership-oriented occupations with potential for mentoring and service.</p></div>
-<div class="card"><h3>Older Adults &amp; Long-Term Neighbors</h3><p>Residents with experience and community ties who may contribute through mentoring, care, and intergenerational relationships.</p></div>
-</div></section>
-<section class="section"><h2 class="section-title">Mosaic Segment Snapshot</h2><div class="grid">
-<div class="card accent-card"><h3>American Royalty (7.61%)</h3><p>Affluent, highly educated households with significant professional resources and potential for civic involvement.</p></div>
-<div class="card accent-card"><h3>Influenced by Influencers (7.12%)</h3><p>Socially and digitally connected households whose networks and communication habits can shape community engagement.</p></div>
-<div class="card accent-card"><h3>Consummate Consumers (6.90%)</h3><p>Established households with substantial consumer and financial resources, suggesting opportunities for stewardship and service.</p></div>
-</div><p><small>Mosaic segments are broad household clusters, not descriptions of every resident.</small></p></section>
-<section class="section"><div class="card accent-card"><h2>Community-Informed Ministry Opportunities</h2><p>The opportunities below are interpretations of demographic patterns and the church's visible ministry identity. They are <strong>not measures of ministry effectiveness</strong> or predictions of how residents will respond. Bar lengths are illustrative priorities for discernment, not statistically calculated scores.</p>
-<div class="score-row"><div class="score-header"><span class="score-label">Family &amp; Next-Generation Discipleship</span><span class="score-rating">Very Strong Opportunity</span></div><div class="bar"><div class="fill" style="width:100%"></div></div><p class="score-description">The increasing share of school-aged children and adults ages 35–54 suggests strong potential for family faith formation and school relationships.</p></div>
-<div class="score-row"><div class="score-header"><span class="score-label">Leadership Development &amp; Faith in Everyday Life</span><span class="score-rating">Very Strong Opportunity</span></div><div class="bar"><div class="fill" style="width:95%"></div></div><p class="score-description">High educational attainment and professional concentration offer opportunities for vocational discipleship, mentoring, and leadership.</p></div>
-<div class="score-row"><div class="score-header"><span class="score-label">Community Partnerships &amp; Mission</span><span class="score-rating">Very Strong Opportunity</span></div><div class="bar"><div class="fill" style="width:95%"></div></div><p class="score-description">The church's outreach identity and available community resources can support service, collaboration, and practical ministry.</p></div>
-<div class="score-row"><div class="score-header"><span class="score-label">Cross-Community Discipleship &amp; Collaboration</span><span class="score-rating">Strong Opportunity</span></div><div class="bar"><div class="fill" style="width:85%"></div></div><p class="score-description">Two campuses serving different neighborhoods create possibilities for shared learning and relationship-building.</p></div>
-</div></section>
-<section class="section"><h2 class="section-title">Potential Ministry Connections</h2><div class="grid">
-<div class="card accent-card"><h3>Family &amp; Next-Generation Discipleship</h3><p>Develop experiences where children, youth, and parents grow in faith together, while strengthening connections with schools and family-serving organizations.</p></div>
-<div class="card accent-card"><h3>Leadership Development &amp; Faith in Everyday Life</h3><p>Help professionals and community leaders integrate vocation, spiritual formation, mentoring, and service.</p></div>
-<div class="card accent-card"><h3>Community Partnerships &amp; Mission</h3><p>Mobilize volunteers, skills, and resources through community breakfast, outreach initiatives, and partnerships that respond to local needs.</p></div>
-<div class="card accent-card"><h3>Cross-Community Discipleship &amp; Collaboration</h3><p>Explore shared ministry and learning between Hyde Park and Grace on Race Street while honoring the distinct context of each campus.</p></div>
-</div></section>
-<section class="section"><h2 class="section-title">Website First Impressions Review</h2><div class="card accent-card"><h3>Overall First Impression</h3><p>Hyde Park UMC presents itself as a welcoming, inclusive, mission-focused congregation committed to embodying the hope and love of Jesus through service, worship, and companionship. Its values of <strong>Curious, Courageous, and Connected</strong> give the website a clear identity.</p></div><br><div class="review-grid">
-<div class="card accent-card"><h3>What We Celebrate</h3><p>Clear mission and values, multiple worship styles, ministries for children through older adults, faith formation, congregational care, community outreach, and the Grace on Race Street campus.</p></div>
-<div class="card accent-card"><h3>What We Notice</h3><p>Inclusion, justice, curiosity, relationships, and service are recurring themes. The church presents discipleship as a way of engaging the wider community, not only attending worship.</p></div>
-<div class="card accent-card"><h3>Questions We Wonder About</h3><p>How are the two campuses learning from one another? Which partnerships are making the greatest difference? How are younger families and adults finding opportunities for leadership and discipleship?</p></div>
-<div class="card accent-card"><h3>Opportunities to Explore</h3><p>Share more stories of transformation from both campuses, examples of community partnership outcomes, and accounts of how the church's Curious, Courageous, and Connected values are lived out.</p></div>
-</div></section>
-<section class="section"><div class="card"><h2>What Makes This Church Distinctive?</h2><p>Hyde Park UMC combines an established neighborhood congregation, a clear commitment to inclusion and justice, and a second campus in Over-the-Rhine. Its multicampus structure offers a practical opportunity to connect leadership, relationships, and mission across different community contexts without assuming those contexts are identical.</p></div></section>
-<section class="section"><div class="card reflection"><h2>Leadership Reflection</h2><p><strong>How might Hyde Park UMC leverage its educational attainment, leadership capacity, and growing school-aged population to deepen discipleship while building meaningful relationships across the distinct communities served by its two campuses?</strong></p></div></section>
-<section class="section"><div class="card"><h2>Sources &amp; Interpretation</h2><p>Demographics: MissionInsite ExecutiveInsite, 2.5-mile study around 1345 Grace Avenue, report generated December 11, 2026. Website observations: <a href="https://www.hydeparkchurch.org" target="_blank" rel="noopener noreferrer">Hyde Park UMC website</a>.</p><p>Demographic figures are estimates and projections. Ministry opportunities and qualitative Mosaic descriptions are interpretive, intended to prompt prayerful discernment rather than substitute for direct community relationships.</p></div></section>
-</main><footer>Multiply Ohio Church &amp; Community Insights<br>Great Miami River District Showcase</footer>
+
+<p>
+
+Embodying the hope and love of Jesus through worship,
+service, companionship, and ministry across Cincinnati
+neighborhoods.
+
+</p>
+
+<div class="metadata">
+
+<strong>Address:</strong>
+1345 Grace Avenue, Cincinnati, Ohio 45208<br>
+
+<strong>District:</strong>
+Great Miami River District<br>
+
+<strong>Context:</strong>
+Affluent Urban / Established Neighborhood<br>
+
+<strong>Church Type:</strong>
+Multicampus Congregation<br>
+
+<strong>Additional Campus:</strong>
+Grace on Race Street, Over-the-Rhine<br>
+
+<strong>Demographic Area:</strong>
+2.5-Mile Radius around the Hyde Park Campus
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="container">
+
+
+<!-- COMMUNITY SNAPSHOT -->
+
+<section class="section">
+
+<h2 class="section-title">Community Snapshot</h2>
+
+<div class="grid">
+
+<div class="metric">
+
+<div class="metric-number">66,585</div>
+
+Residents
+
+</div>
+
+<div class="metric">
+
+<div class="metric-number">37.89</div>
+
+Average Age
+
+</div>
+
+<div class="metric">
+
+<div class="metric-number">$150,994</div>
+
+Average Household Income
+
+</div>
+
+<div class="metric">
+
+<div class="metric-number">-0.71%</div>
+
+Population Change
+
+</div>
+
+</div>
+
+<p class="source-note">
+
+Source: MissionInsite ExecutiveInsite Report,
+December 11, 2026.
+
+Population change represents the projected change
+from 2026 to 2031.
+
+</p>
+
+</section>
+
+
+<!-- COMMUNITY CHARACTERISTICS -->
+
+<section class="section">
+
+<h2 class="section-title">Community Characteristics</h2>
+
+<div class="grid">
+
+<div class="card accent-card">
+
+<h3>Exceptional Educational Attainment</h3>
+
+<p>
+
+Bachelor's degree attainment reaches 36.66%,
+while graduate and professional degrees represent
+28.93% of adults age 25 and older.
+
+Both significantly exceed Ohio averages.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Growing Middle-Life Population</h3>
+
+<p>
+
+Adults ages 35–54 represent one of the strongest
+areas of demographic growth.
+
+This population is projected to increase from
+26.72% to 32.52% of residents by 2031.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Increasing School-Aged Population</h3>
+
+<p>
+
+Children ages 5–17 are projected to increase
+from 13.48% to 16.96% of the population.
+
+Younger elementary-aged children represent
+a particularly significant area of growth.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Professional Leadership Capacity</h3>
+
+<p>
+
+Professional specialty and managerial occupations
+significantly exceed state averages.
+
+The community has substantial educational,
+professional, and leadership resources.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EXECUTIVE INSIGHT -->
+
+<section class="section">
+
+<div class="card executive">
+
+<h2>Executive Insight</h2>
+
+<p>
+
+Hyde Park UMC serves one of the most highly educated
+and professionally engaged mission fields in the region.
+
+</p>
+
+<p>
+
+The combination of growing middle-life households,
+increasing school-aged children, exceptional educational
+attainment, and significant leadership capacity creates
+opportunities for family discipleship, leadership
+development, mentoring, generosity, and community
+engagement.
+
+</p>
+
+<p>
+
+The congregation's commitment to inclusion, justice,
+and service, together with its two-campus ministry
+model, creates opportunities to connect resources,
+relationships, and discipleship across different
+Cincinnati neighborhoods.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- MULTICAMPUS MINISTRY -->
+
+<section class="section">
+
+<div class="card accent-card">
+
+<h2>Multicampus Ministry & Community Connections</h2>
+
+<p>
+
+Hyde Park UMC describes itself as one church with
+two campuses and one shared mission.
+
+</p>
+
+<p>
+
+Its Grace on Race Street campus extends the
+congregation's ministry into Cincinnati's historic
+Over-the-Rhine neighborhood.
+
+</p>
+
+<p>
+
+Through worship, service, companionship, and
+community engagement, the two campuses provide
+opportunities for shared discipleship, leadership
+development, and relationships across different
+neighborhood contexts.
+
+</p>
+
+<p>
+
+This relationship creates opportunities for
+congregational resources, volunteers, and ministry
+leaders to collaborate while honoring the distinct
+needs and identities of the communities they serve.
+
+</p>
+
+<p>
+
+<strong>Important Context:</strong>
+
+The demographic information in this profile applies
+specifically to the 2.5-mile radius surrounding the
+Hyde Park campus.
+
+The Over-the-Rhine community represents a separate
+mission field with its own demographic characteristics.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- UNDERSTANDING THE COMMUNITY -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Understanding the Community</h2>
+
+<p>
+
+The Hyde Park study area contains more than
+66,000 residents and is projected to experience
+a modest population decline over the next five years.
+
+</p>
+
+<p>
+
+However, the most significant demographic story
+is not population decline.
+
+It is the changing composition of the community.
+
+</p>
+
+<p>
+
+Adults ages 35–54 and school-aged children are
+becoming larger shares of the population.
+
+At the same time, educational attainment,
+professional leadership capacity, and household
+income remain exceptionally strong.
+
+</p>
+
+<p>
+
+Family households with children are predominantly
+married-couple households, although single-parent
+households are projected to increase modestly
+as a share of families with children.
+
+</p>
+
+<p>
+
+These realities create opportunities for churches
+that help families deepen faith, connect professional
+life with discipleship, and mobilize community
+resources for meaningful service.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- WHO LIVES NEARBY -->
+
+<section class="section">
+
+<h2 class="section-title">Who Lives Nearby?</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Families with School-Aged Children</h3>
+
+<p>
+
+Households navigating parenting, education,
+school activities, and family faith formation
+in a community experiencing growth among
+school-aged children.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Middle-Life Adults</h3>
+
+<p>
+
+Adults ages 35–54 balancing careers,
+family responsibilities, leadership,
+and community involvement.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Professionals & Community Leaders</h3>
+
+<p>
+
+Residents serving in management,
+professional occupations, education,
+healthcare, business, and community leadership.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Older Adults & Long-Term Neighbors</h3>
+
+<p>
+
+Residents with significant experience,
+community connections, and opportunities
+to contribute through mentoring,
+care, and intergenerational relationships.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MOSAIC SEGMENT SNAPSHOT -->
+
+<section class="section">
+
+<h2 class="section-title">Mosaic Segment Snapshot</h2>
+
+<div class="grid">
+
+<div class="card accent-card">
+
+<h3>American Royalty</h3>
+
+<p>
+
+Highly educated and affluent households
+with substantial professional resources,
+leadership influence, and opportunities
+for civic involvement.
+
+</p>
+
+<p><strong>7.61% of households</strong></p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Influenced by Influencers</h3>
+
+<p>
+
+Socially and digitally connected households
+whose relationships, communication habits,
+and community engagement are often shaped
+through networks and cultural interaction.
+
+</p>
+
+<p><strong>7.12% of households</strong></p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Consummate Consumers</h3>
+
+<p>
+
+Established households with significant
+financial resources, professional engagement,
+and opportunities for stewardship,
+generosity, and community participation.
+
+</p>
+
+<p><strong>6.90% of households</strong></p>
+
+</div>
+
+</div>
+
+<p class="source-note">
+
+Mosaic segments are broad household classifications
+based on shared characteristics.
+
+They do not describe every resident or household
+within the community.
+
+</p>
+
+</section>
+
+
+<!-- COMMUNITY-INFORMED MINISTRY OPPORTUNITIES -->
+
+<section class="section">
+
+<div class="card accent-card">
+
+<h2>Community-Informed Ministry Opportunities</h2>
+
+<p>
+
+The opportunities below are informed by demographic
+trends, household characteristics, community dynamics,
+and the church's visible ministry identity.
+
+</p>
+
+<p>
+
+These ratings do <strong>not</strong> measure ministry
+effectiveness or predict how residents will respond.
+
+Instead, they highlight areas where demographic
+and community conditions suggest meaningful
+opportunities for ministry.
+
+</p>
+
+<p>
+
+The bars represent interpretive priorities for
+prayerful discernment rather than statistically
+calculated scores.
+
+</p>
+
+
+<!-- FAMILY DISCIPLESHIP -->
+
+<div class="score-row">
+
+<div class="score-header">
+
+<span class="score-label">
+Family & Next-Generation Discipleship
+</span>
+
+<span class="score-rating">
+Very Strong Opportunity
+</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:100%"></div>
+
+</div>
+
+<p class="score-description">
+
+The increasing share of school-aged children
+and adults ages 35–54 suggests significant
+opportunities for family faith formation,
+children's ministry, youth discipleship,
+and relationships with schools.
+
+</p>
+
+</div>
+
+
+<!-- LEADERSHIP DEVELOPMENT -->
+
+<div class="score-row">
+
+<div class="score-header">
+
+<span class="score-label">
+Leadership Development & Faith in Everyday Life
+</span>
+
+<span class="score-rating">
+Very Strong Opportunity
+</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:95%"></div>
+
+</div>
+
+<p class="score-description">
+
+Exceptional educational attainment and
+professional leadership capacity create
+opportunities for vocational discipleship,
+mentoring, leadership development,
+and community service.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY PARTNERSHIPS -->
+
+<div class="score-row">
+
+<div class="score-header">
+
+<span class="score-label">
+Community Partnerships & Mission
+</span>
+
+<span class="score-rating">
+Very Strong Opportunity
+</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:95%"></div>
+
+</div>
+
+<p class="score-description">
+
+The community's professional and financial
+resources, combined with the church's existing
+commitment to service, create opportunities
+for partnerships, outreach, and practical
+community engagement.
+
+</p>
+
+</div>
+
+
+<!-- CROSS-COMMUNITY MINISTRY -->
+
+<div class="score-row">
+
+<div class="score-header">
+
+<span class="score-label">
+Cross-Community Discipleship & Collaboration
+</span>
+
+<span class="score-rating">
+Strong Opportunity
+</span>
+
+</div>
+
+<div class="bar">
+
+<div class="fill" style="width:85%"></div>
+
+</div>
+
+<p class="score-description">
+
+The two-campus ministry model creates
+opportunities for shared learning,
+leadership development, volunteer
+collaboration, and meaningful relationships
+across different Cincinnati neighborhoods.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- POTENTIAL MINISTRY CONNECTIONS -->
+
+<section class="section">
+
+<h2 class="section-title">Potential Ministry Connections</h2>
+
+<div class="grid">
+
+<div class="card accent-card">
+
+<h3>Family & Next-Generation Discipleship</h3>
+
+<p>
+
+Develop intentional opportunities for parents,
+children, and youth to grow together in faith
+while strengthening relationships with schools
+and family-serving organizations.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Leadership Development & Faith in Everyday Life</h3>
+
+<p>
+
+Equip professionals and community leaders
+to connect discipleship with vocation,
+service, mentoring, and meaningful
+community leadership.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Community Partnerships & Mission</h3>
+
+<p>
+
+Strengthen opportunities for congregational
+resources, volunteers, and community partnerships
+to address practical needs and expand ministry
+impact throughout Cincinnati.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Cross-Community Discipleship & Collaboration</h3>
+
+<p>
+
+Explore opportunities for shared learning,
+leadership development, and ministry
+collaboration between Hyde Park and
+Grace on Race Street while honoring the
+distinct context of each campus.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WEBSITE FIRST IMPRESSIONS REVIEW -->
+
+<section class="section">
+
+<h2 class="section-title">Website First Impressions Review</h2>
+
+<div class="card accent-card">
+
+<h3>Overall First Impression</h3>
+
+<p>
+
+Hyde Park UMC presents itself as a welcoming,
+inclusive, and mission-focused congregation
+committed to embodying the hope and love of
+Jesus through service, worship, and companionship.
+
+</p>
+
+<p>
+
+The website communicates a clear sense of
+identity through three core values:
+
+<strong>Curious, Courageous, and Connected.</strong>
+
+These values emphasize thoughtful faith exploration,
+justice, authentic relationships, and belonging.
+
+</p>
+
+<p>
+
+The overall impression is of a congregation
+that combines established traditions with
+a commitment to serving a changing community.
+
+</p>
+
+</div>
+
+<br>
+
+<div class="review-grid">
+
+<div class="card accent-card">
+
+<h3>What We Celebrate</h3>
+
+<p>
+
+The church communicates a clear mission
+and memorable values.
+
+Traditional and contemporary worship
+opportunities provide multiple entry points
+for participation.
+
+</p>
+
+<p>
+
+Children, youth, young adults, adult faith
+formation, senior adults, music ministry,
+and congregational care are all visible.
+
+</p>
+
+<p>
+
+The congregation's commitment to inclusion,
+community outreach, and its Grace on Race Street
+campus demonstrates ministry beyond its
+primary worship location.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>What We Notice</h3>
+
+<p>
+
+Inclusion, justice, spiritual curiosity,
+relationships, and community engagement
+are recurring themes throughout the website.
+
+</p>
+
+<p>
+
+The church consistently communicates that
+discipleship involves not only worship and
+learning but also service, relationships,
+and engagement with the wider community.
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Questions We Wonder About</h3>
+
+<p>
+
+How are the Hyde Park and Grace on Race Street
+campuses learning from one another?
+
+</p>
+
+<p>
+
+What stories best illustrate the impact
+of the church's community partnerships?
+
+</p>
+
+<p>
+
+How are young adults and families becoming
+involved in leadership and discipleship?
+
+</p>
+
+<p>
+
+What opportunities exist to build relationships
+across the different communities served
+by the two campuses?
+
+</p>
+
+</div>
+
+
+<div class="card accent-card">
+
+<h3>Opportunities to Explore</h3>
+
+<p>
+
+Highlight stories of transformation
+emerging from both campuses.
+
+</p>
+
+<p>
+
+Share examples of community partnerships
+and their impact.
+
+</p>
+
+<p>
+
+Feature young-adult and family
+discipleship stories.
+
+</p>
+
+<p>
+
+Showcase how the church's Curious,
+Courageous, and Connected values
+are lived out through worship,
+service, and community relationships.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WHAT MAKES THIS CHURCH DISTINCTIVE -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>What Makes This Church Distinctive?</h2>
+
+<p>
+
+Hyde Park UMC's distinctive strength is its
+combination of established congregational
+resources, intentional inclusion, and ministry
+across different community contexts.
+
+</p>
+
+<p>
+
+The church's ministry identity centers around
+three values:
+
+</p>
+
+<ul>
+
+<li>
+
+<strong>Curious:</strong>
+Encouraging thoughtful faith exploration,
+questions, and spiritual growth.
+
+</li>
+
+<li>
+
+<strong>Courageous:</strong>
+Connecting faith with justice,
+compassion, and meaningful action.
+
+</li>
+
+<li>
+
+<strong>Connected:</strong>
+Creating authentic relationships,
+belonging, and community across
+generations and cultures.
+
+</li>
+
+</ul>
+
+<p>
+
+Its two-campus ministry model provides
+opportunities to connect people, resources,
+and leadership across Cincinnati while
+developing approaches to discipleship
+that respond to different neighborhood contexts.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- LEADERSHIP REFLECTION -->
+
+<section class="section">
+
+<div class="reflection">
+
+<h2>Leadership Reflection</h2>
+
+<p>
+
+<strong>
+
+How might Hyde Park UMC leverage its extraordinary
+educational attainment, leadership capacity,
+and growing family population to deepen
+discipleship while building meaningful
+relationships and expanding its impact
+across the diverse communities served
+by its two campuses?
+
+</strong>
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- SOURCES -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Sources & Interpretation</h2>
+
+<p>
+
+<strong>Demographic Source:</strong>
+
+MissionInsite ExecutiveInsite Report,
+2.5-mile study area surrounding
+1345 Grace Avenue, Cincinnati, Ohio.
+
+Report generated December 11, 2026.
+
+</p>
+
+<p>
+
+<strong>Website Source:</strong>
+
+<a href="https://www.hydeparkchurch.org"
+target="_blank"
+rel="noopener noreferrer">
+
+Hyde Park UMC Website
+
+</a>
+
+</p>
+
+<p>
+
+Demographic figures include estimates
+and projections.
+
+Ministry opportunities and Mosaic descriptions
+are interpretations intended to encourage
+curiosity, community engagement, and prayerful
+discernment.
+
+They do not replace relationships with neighbors
+or the congregation's ongoing discernment
+of where God is already at work.
+
+</p>
+
+</div>
+
+</section>
+
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+Multiply Ohio Church & Community Insights
+
+<br>
+
+Great Miami River District Showcase
+
+</footer>
+
 </body>
+
 </html>
