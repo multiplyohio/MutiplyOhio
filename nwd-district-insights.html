@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -9,120 +11,171 @@
 <style>
 
 :root{
-  --navy:#14395b;
-  --blue:#2f6ca3;
-  --light:#f5f7fa;
-  --white:#ffffff;
-  --text:#333333;
+    --navy:#14395b;
+    --blue:#2f6ca3;
+    --light:#f5f7fa;
+    --white:#ffffff;
+    --text:#333333;
 }
 
 *{
-  box-sizing:border-box;
+    box-sizing:border-box;
 }
 
 body{
-  margin:0;
-  font-family:Segoe UI,Arial,sans-serif;
-  background:var(--light);
-  color:var(--text);
-  line-height:1.6;
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.6;
 }
 
 .hero{
-  background:linear-gradient(135deg,#14395b,#2f6ca3);
-  color:white;
-  padding:80px 30px;
+    background:linear-gradient(135deg,#14395b,#2f6ca3);
+    color:white;
+    padding:80px 30px;
 }
 
 .hero-content{
-  max-width:1200px;
-  margin:auto;
+    max-width:1200px;
+    margin:auto;
 }
 
 .hero h1{
-  font-size:3rem;
-  margin-bottom:10px;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:1.15rem;
+    line-height:1.7;
 }
 
 .container{
-  max-width:1200px;
-  margin:auto;
-  padding:40px 20px;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
 }
 
 .section{
-  margin-bottom:50px;
+    margin-bottom:50px;
 }
 
 .section-title{
-  color:#14395b;
-  font-size:2rem;
-  margin-bottom:20px;
+    color:#14395b;
+    font-size:2rem;
+    margin-bottom:20px;
 }
 
 .metric-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
 }
 
 .metric{
-  background:white;
-  border-radius:14px;
-  padding:25px;
-  text-align:center;
-  box-shadow:0 4px 12px rgba(0,0,0,.08);
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
 }
 
 .metric-number{
-  font-size:2rem;
-  font-weight:700;
-  color:#14395b;
+    font-size:2rem;
+    font-weight:700;
+    color:#14395b;
 }
 
 .grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
 }
 
 .card{
-  background:white;
-  padding:25px;
-  border-radius:14px;
-  box-shadow:0 4px 12px rgba(0,0,0,.08);
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#14395b;
+    margin-top:0;
 }
 
 .accent-card{
-  border-left:6px solid #2f6ca3;
+    border-left:6px solid #2f6ca3;
 }
 
 .executive{
-  background:#14395b;
-  color:white;
+    background:#14395b;
+    color:white;
 }
 
 .executive h2{
-  color:white;
+    color:white;
 }
 
 .button{
-  display:inline-block;
-  margin:8px;
-  padding:12px 18px;
-  background:#2f6ca3;
-  color:white;
-  text-decoration:none;
-  border-radius:8px;
-  font-weight:600;
+    display:inline-block;
+    margin:8px;
+    padding:12px 18px;
+    background:#2f6ca3;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.button:hover{
+    background:#14395b;
+}
+
+.button:focus-visible{
+    outline:3px solid #e5a83b;
+    outline-offset:3px;
+}
+
+.reflection{
+    background:#edf5fb;
+    border-left:6px solid #2f6ca3;
+}
+
+.source-note{
+    font-size:.9rem;
+    color:#666666;
 }
 
 footer{
-  background:#14395b;
-  color:white;
-  text-align:center;
-  padding:30px;
-  margin-top:60px;
+    background:#14395b;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+@media(max-width:600px){
+
+    .hero{
+        padding:45px 20px;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .section-title{
+        font-size:1.7rem;
+    }
+
+    .grid,
+    .metric-grid{
+        grid-template-columns:1fr;
+    }
+
 }
 
 </style>
@@ -130,6 +183,9 @@ footer{
 </head>
 
 <body>
+
+
+<!-- HERO SECTION -->
 
 <section class="hero">
 
@@ -143,9 +199,14 @@ Church & Community Insights Dashboard
 
 <br><br>
 
-Understanding demographic trends, leadership capacity,
-community engagement, discipleship opportunities,
-and ministry innovation throughout Northeast Ohio.
+Understanding demographic change,
+family discipleship,
+leadership development,
+community care,
+cultural diversity,
+church multiplication,
+and emerging opportunities
+for collaboration throughout Northeast Ohio.
 
 </p>
 
@@ -153,7 +214,11 @@ and ministry innovation throughout Northeast Ohio.
 
 </section>
 
+
 <div class="container">
+
+
+<!-- DISTRICT EXECUTIVE INSIGHT -->
 
 <section class="section">
 
@@ -163,15 +228,80 @@ and ministry innovation throughout Northeast Ohio.
 
 <p>
 
-The Northern Waters District contains some of the most educated, professionally engaged, and demographically diverse communities in the conference.
+The Northern Waters District represents
+one of the most diverse collections
+of ministry environments
+within the Multiply Ohio Showcase.
 
-Across the district, churches serve highly educated suburban communities, diverse urban neighborhoods, university-influenced mission fields, and growing retirement-age populations. Leadership development, family discipleship, intergenerational ministry, community engagement, and justice-focused ministry emerge as consistent opportunities throughout the district.
+</p>
+
+<p>
+
+The congregations represented serve
+highly educated suburban communities,
+established residential neighborhoods,
+culturally diverse urban communities,
+university-connected mission fields,
+and neighborhoods where practical
+community care remains an important priority.
+
+</p>
+
+<p>
+
+Several communities demonstrate
+exceptional educational attainment,
+professional leadership capacity,
+strong family households,
+and substantial financial resources.
+
+</p>
+
+<p>
+
+Other communities are experiencing
+changing family structures,
+economic challenges,
+increasing cultural diversity,
+and significant opportunities
+for neighborhood engagement
+and practical support.
+
+</p>
+
+<p>
+
+Across these different settings,
+several ministry opportunities emerge:
+
+family discipleship,
+leadership development,
+intergenerational relationships,
+community care,
+inclusive ministry,
+young adult engagement,
+and church multiplication.
+
+</p>
+
+<p>
+
+The district's greatest opportunity
+may emerge through helping congregations
+recognize their distinctive strengths
+while exploring how shared learning,
+resources, relationships,
+and ministry partnerships
+can strengthen their collective witness.
 
 </p>
 
 </div>
 
 </section>
+
+
+<!-- DISTRICT SNAPSHOT -->
 
 <section class="section">
 
@@ -181,7 +311,7 @@ Across the district, churches serve highly educated suburban communities, divers
 
 <div class="metric">
 
-<div class="metric-number">13</div>
+<div class="metric-number">15</div>
 
 Churches Profiled
 
@@ -189,17 +319,9 @@ Churches Profiled
 
 <div class="metric">
 
-<div class="metric-number">Leaders</div>
+<div class="metric-number">Diverse</div>
 
-Primary Opportunity
-
-</div>
-
-<div class="metric">
-
-<div class="metric-number">Families</div>
-
-Consistent Strength
+Community Contexts
 
 </div>
 
@@ -207,13 +329,34 @@ Consistent Strength
 
 <div class="metric-number">65+</div>
 
-Fastest Growing Group
+Growing Population Segment
+
+</div>
+
+<div class="metric">
+
+<div class="metric-number">Multiple</div>
+
+Ministry & Leadership Opportunities
 
 </div>
 
 </div>
+
+<p class="source-note">
+
+These figures describe congregations
+and ministry expressions represented
+in the Multiply Ohio Showcase,
+not the total number of churches
+in the Northern Waters District.
+
+</p>
 
 </section>
+
+
+<!-- MINISTRY CONTEXTS -->
 
 <section class="section">
 
@@ -221,19 +364,118 @@ Fastest Growing Group
 
 <div class="grid">
 
+
+<!-- AFFLUENT SUBURBAN COMMUNITIES -->
+
 <div class="card accent-card">
 
-<h3>Affluent Suburban Communities</h3>
+<h3>Affluent & Established Suburban Communities</h3>
 
 <p>
 
-Represented by <strong>Avon UMC</strong>, <strong>Mayfield UMC</strong>, <strong>Mentor UMC</strong>, <strong>Montrose-Zion UMC</strong>, <strong>Strongsville UMC</strong>, and <strong>Garfield Memorial UMC</strong>.
+Represented by Avon UMC,
+United Methodist Church of Berea,
+Garfield Memorial UMC,
+Mayfield UMC,
+Mentor UMC,
+Montrose-Zion UMC,
+and Strongsville UMC.
 
-These communities demonstrate high educational attainment, leadership capacity, strong family households, and increasing retirement-age adults.
+</p>
+
+<p>
+
+These communities demonstrate
+significant educational attainment,
+professional leadership capacity,
+strong family households,
+and increasing retirement-age populations.
+
+</p>
+
+<p>
+
+Several also demonstrate substantial
+financial resources and opportunities
+for generosity,
+community partnerships,
+mentoring,
+and leadership development.
+
+</p>
+
+<p>
+
+These congregations may discover
+opportunities to connect faith
+with vocation,
+family life,
+community leadership,
+and meaningful service.
 
 </p>
 
 </div>
+
+
+<!-- ESTABLISHED SUBURBAN COMMUNITIES -->
+
+<div class="card accent-card">
+
+<h3>Established Urban & Suburban Communities</h3>
+
+<p>
+
+Represented by Cuyahoga Falls First UMC
+and Rocky River UMC.
+
+</p>
+
+<p>
+
+These congregations serve established
+communities where family relationships,
+educational attainment,
+community involvement,
+and changing age distributions
+create significant ministry opportunities.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First demonstrates
+visible strengths in children's ministry,
+Christian education,
+music and arts,
+and practical community care.
+
+</p>
+
+<p>
+
+Rocky River UMC demonstrates
+strong opportunities through
+discipleship,
+family ministry,
+community engagement,
+and ministry multiplication.
+
+</p>
+
+<p>
+
+Both contexts invite congregations
+to strengthen existing relationships
+while exploring new ways
+to engage surrounding communities.
+
+</p>
+
+</div>
+
+
+<!-- URBAN MULTICULTURAL COMMUNITIES -->
 
 <div class="card accent-card">
 
@@ -241,37 +483,199 @@ These communities demonstrate high educational attainment, leadership capacity, 
 
 <p>
 
-Represented by <strong>Aldersgate UMC</strong>, <strong>Centenary UMC</strong>, <strong>Church of the Saviour UMC</strong>, and <strong>Wilson UMC</strong>.
+Represented by Aldersgate UMC,
+Centenary UMC,
+Church of the Saviour UMC,
+Wilson UMC,
+and Story Church.
 
-These mission fields emphasize diversity, neighborhood identity, family support, justice, and community engagement.
+</p>
+
+<p>
+
+These mission fields include
+significant racial and cultural diversity,
+different economic circumstances,
+changing family structures,
+and strong neighborhood identities.
+
+</p>
+
+<p>
+
+Opportunities emerge through
+inclusive hospitality,
+family support,
+community care,
+cross-cultural relationships,
+justice,
+and neighborhood partnerships.
+
+</p>
+
+<p>
+
+These settings invite churches
+to build ministry around
+authentic relationships
+and the everyday experiences
+of the people they serve.
 
 </p>
 
 </div>
 
+
+<!-- UNIVERSITY COMMUNITY -->
+
 <div class="card accent-card">
 
-<h3>University Community</h3>
+<h3>University & Young Adult Communities</h3>
 
 <p>
 
-Represented by <strong>United Methodist Church of Kent</strong>.
+Represented particularly by
+United Methodist Church of Kent.
 
-A unique environment heavily influenced by Kent State University and one of the strongest concentrations of young adults in the project.
+</p>
+
+<p>
+
+The surrounding community
+is strongly influenced
+by Kent State University
+and includes one of the
+largest concentrations
+of college-aged adults
+within the showcase.
+
+</p>
+
+<p>
+
+This creates opportunities
+for campus ministry,
+young adult discipleship,
+vocational discernment,
+leadership development,
+and spiritual exploration.
+
+</p>
+
+<p>
+
+The congregation's ministry context
+also invites intergenerational
+relationships between students,
+families,
+and long-term community residents.
 
 </p>
 
 </div>
 
+
+<!-- CHURCH MULTIPLICATION -->
+
 <div class="card accent-card">
 
-<h3>Mission & Church Multiplication</h3>
+<h3>Church Multiplication & Neighborhood Ministry</h3>
 
 <p>
 
-Represented by <strong>Rocky River UMC</strong> and its partnership with Story Church Cleveland.
+Represented by Rocky River UMC
+and Story Church.
 
-The district demonstrates ongoing commitment to outreach, neighborhood engagement, and missional expansion.
+</p>
+
+<p>
+
+Story Church demonstrates
+a contextual expression
+of Christian community
+within Cleveland's Cudell neighborhood.
+
+</p>
+
+<p>
+
+Its Saturday gatherings combine
+worship,
+coffee and conversation,
+and practical support through
+Twice Blessed Free Store.
+
+</p>
+
+<p>
+
+The partnership with Rocky River UMC
+demonstrates how an established congregation
+can extend ministry into a different
+community context through shared resources,
+leadership,
+and neighborhood relationships.
+
+</p>
+
+<p>
+
+This model provides opportunities
+for learning about contextual discipleship,
+volunteer development,
+community partnerships,
+and new faith communities.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY CARE CONTEXTS -->
+
+<div class="card accent-card">
+
+<h3>Community Care & Relationship-Centered Ministry</h3>
+
+<p>
+
+Several congregations demonstrate
+significant strengths in
+practical care,
+education,
+healing,
+and community support.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First UMC
+provides examples through
+Soup's On,
+First Church Feeds,
+Family Promise,
+OPEN M,
+and other mission partnerships.
+
+</p>
+
+<p>
+
+Story Church demonstrates
+another approach through
+Twice Blessed Free Store
+and Meals on Madison.
+
+</p>
+
+<p>
+
+These ministries provide
+opportunities for churches
+to respond to practical needs
+while developing meaningful
+relationships and discipleship pathways.
 
 </p>
 
@@ -280,6 +684,9 @@ The district demonstrates ongoing commitment to outreach, neighborhood engagemen
 </div>
 
 </section>
+
+
+<!-- DISTRICT-WIDE MINISTRY OPPORTUNITIES -->
 
 <section class="section">
 
@@ -287,49 +694,478 @@ The district demonstrates ongoing commitment to outreach, neighborhood engagemen
 
 <div class="grid">
 
+
+<!-- FAMILY DISCIPLESHIP -->
+
 <div class="card accent-card">
 
-<h3>Leadership Development</h3>
+<h3>Family & Next-Generation Discipleship</h3>
 
 <p>
 
-Exceptional educational attainment and professional influence create one of the strongest leadership-development environments in the conference.
+Family discipleship remains
+an important opportunity
+throughout much of the district.
+
+</p>
+
+<p>
+
+Several suburban communities
+demonstrate strong family households
+and opportunities for children
+and youth ministry.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First UMC
+and Story Church serve communities
+where school-aged children
+are becoming larger shares
+of the population.
+
+</p>
+
+<p>
+
+At the same time,
+changing household structures
+in several communities
+suggest the importance
+of supporting parents,
+caregivers,
+and families of different kinds.
+
+</p>
+
+<p>
+
+Effective family ministry
+may include faith formation,
+mentoring,
+parenting support,
+school partnerships,
+and practical care.
 
 </p>
 
 </div>
 
+
+<!-- LEADERSHIP DEVELOPMENT -->
+
 <div class="card accent-card">
 
-<h3>Family Discipleship</h3>
+<h3>Leadership Development & Faith in Everyday Life</h3>
 
 <p>
 
-Family households remain a dominant demographic strength throughout much of the district.
+Several communities demonstrate
+educational attainment
+and professional leadership capacity
+significantly above Ohio averages.
+
+</p>
+
+<p>
+
+Garfield Memorial UMC,
+Montrose-Zion UMC,
+Mayfield UMC,
+Avon UMC,
+and other suburban congregations
+serve communities with substantial
+leadership potential.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for vocational discipleship,
+mentoring,
+leadership development,
+and connecting professional skills
+with meaningful community service.
+
+</p>
+
+<p>
+
+Leadership development should also
+recognize the gifts,
+experience,
+and community knowledge
+present within urban neighborhoods
+and emerging faith communities.
 
 </p>
 
 </div>
 
+
+<!-- INTERGENERATIONAL MINISTRY -->
+
 <div class="card accent-card">
 
-<h3>Intergenerational Ministry</h3>
+<h3>Intergenerational Ministry & Senior Adult Engagement</h3>
 
 <p>
 
-Retirement-age adults represent one of the strongest demographic trends while family households remain highly visible.
+Retirement-age adults represent
+one of the strongest demographic
+growth trends across many
+of the district's study areas.
+
+</p>
+
+<p>
+
+This creates opportunities
+to connect older adults
+with children,
+youth,
+families,
+students,
+and emerging leaders.
+
+</p>
+
+<p>
+
+Mentoring,
+caregiving,
+purposeful retirement,
+shared service,
+and spiritual formation
+can strengthen relationships
+across generations.
+
+</p>
+
+<p>
+
+These ministries may also help
+older adults discover
+continued purpose
+and opportunities
+for meaningful leadership.
 
 </p>
 
 </div>
 
+
+<!-- COMMUNITY CARE -->
+
 <div class="card accent-card">
 
-<h3>Community Engagement</h3>
+<h3>Community Care & Practical Support</h3>
 
 <p>
 
-Justice ministries, service initiatives, neighborhood outreach, mentoring, and relationship-building opportunities are highly visible throughout the district.
+Several communities demonstrate
+economic differences,
+changing family structures,
+and significant opportunities
+for practical support.
+
+</p>
+
+<p>
+
+Story Church provides
+a neighborhood-centered example
+through Twice Blessed Free Store
+and Meals on Madison.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First UMC
+demonstrates established
+community care partnerships
+through food assistance,
+family support,
+and other mission ministries.
+
+</p>
+
+<p>
+
+These examples suggest opportunities
+for churches to strengthen
+relationships while responding
+to everyday needs.
+
+</p>
+
+<p>
+
+Community care can become
+an important pathway
+for hospitality,
+trust,
+discipleship,
+and shared ministry.
+
+</p>
+
+</div>
+
+
+<!-- CROSS-CULTURAL MINISTRY -->
+
+<div class="card accent-card">
+
+<h3>Cross-Cultural Relationships & Inclusive Ministry</h3>
+
+<p>
+
+The district includes
+culturally diverse urban
+and suburban communities.
+
+</p>
+
+<p>
+
+Aldersgate UMC,
+Centenary UMC,
+Church of the Saviour UMC,
+Wilson UMC,
+and Story Church
+serve neighborhoods with
+significant racial,
+ethnic,
+and cultural diversity.
+
+</p>
+
+<p>
+
+Story Church's surrounding community
+includes a substantial
+Hispanic and Latino population.
+
+</p>
+
+<p>
+
+These contexts create opportunities
+for culturally responsive communication,
+inclusive hospitality,
+shared leadership,
+and partnerships with
+community organizations.
+
+</p>
+
+<p>
+
+Cross-cultural relationships
+may also strengthen learning
+and collaboration
+throughout the wider district.
+
+</p>
+
+</div>
+
+
+<!-- UNIVERSITY MINISTRY -->
+
+<div class="card accent-card">
+
+<h3>Young Adult & University Ministry</h3>
+
+<p>
+
+United Methodist Church of Kent
+serves a community with
+significant university influence
+and a large population
+of students and young adults.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for spiritual exploration,
+vocational discernment,
+mentoring,
+leadership development,
+and community formation.
+
+</p>
+
+<p>
+
+Other congregations may also
+discover opportunities
+to engage young adults
+through relationships,
+service,
+and faith conversations
+connected to everyday life.
+
+</p>
+
+</div>
+
+
+<!-- MUSIC AND ARTS -->
+
+<div class="card accent-card">
+
+<h3>Music, Arts & Community Engagement</h3>
+
+<p>
+
+Several congregations demonstrate
+strong traditions in music,
+worship,
+arts,
+and educational programming.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First UMC
+provides a particularly visible example
+through concerts,
+children's music,
+youth programming,
+and arts-related activities.
+
+</p>
+
+<p>
+
+These ministries can provide
+welcoming opportunities
+for people to connect
+with Christian community
+outside traditional worship.
+
+</p>
+
+<p>
+
+Music and arts may also
+create opportunities
+for intergenerational relationships
+and partnerships
+with local organizations.
+
+</p>
+
+</div>
+
+
+<!-- CHURCH MULTIPLICATION -->
+
+<div class="card accent-card">
+
+<h3>Church Multiplication & Ministry Innovation</h3>
+
+<p>
+
+Story Church and Rocky River UMC
+demonstrate an approach
+to ministry multiplication
+through contextual worship,
+neighborhood relationships,
+and shared resources.
+
+</p>
+
+<p>
+
+This partnership provides
+opportunities to explore
+how established congregations
+can support new expressions
+of Christian community.
+
+</p>
+
+<p>
+
+The district may also learn
+from Story Church's integration
+of worship,
+hospitality,
+community meals,
+and practical support.
+
+</p>
+
+<p>
+
+These experiences can inform
+future ministry innovation,
+leadership development,
+and collaborative mission.
+
+</p>
+
+</div>
+
+
+<!-- COLLABORATIVE MINISTRY -->
+
+<div class="card accent-card">
+
+<h3>Collaborative Ministry & Shared Resources</h3>
+
+<p>
+
+The district includes congregations
+with different strengths,
+including professional expertise,
+financial resources,
+cultural knowledge,
+educational ministries,
+community partnerships,
+and neighborhood relationships.
+
+</p>
+
+<p>
+
+These strengths create opportunities
+for shared learning,
+mentoring,
+volunteer partnerships,
+and collaborative ministry.
+
+</p>
+
+<p>
+
+Congregations serving different
+community contexts may discover
+that working together
+allows them to respond
+to opportunities
+that would be difficult
+to address individually.
+
+</p>
+
+<p>
+
+The goal is not for every church
+to pursue the same strategy,
+but to recognize how
+different strengths
+may complement one another.
 
 </p>
 
@@ -338,6 +1174,9 @@ Justice ministries, service initiatives, neighborhood outreach, mentoring, and r
 </div>
 
 </section>
+
+
+<!-- EMERGING TRENDS -->
 
 <section class="section">
 
@@ -345,49 +1184,307 @@ Justice ministries, service initiatives, neighborhood outreach, mentoring, and r
 
 <div class="grid">
 
+
+<!-- RETIREMENT GROWTH -->
+
 <div class="card accent-card">
 
-<h3>Retirement Growth</h3>
+<h3>Growing Retirement-Age Populations</h3>
 
 <p>
 
-Every profile shows measurable growth among retirement-age adults, making this one of the strongest district-wide changes.
+Adults age 65 and older
+are becoming larger shares
+of the population
+in many communities
+represented throughout the district.
+
+</p>
+
+<p>
+
+This creates opportunities
+for senior adult engagement,
+caregiving,
+mentoring,
+leadership development,
+and relationships
+across generations.
 
 </p>
 
 </div>
 
+
+<!-- DIFFERENT ECONOMIC REALITIES -->
+
 <div class="card accent-card">
 
-<h3>Educational Attainment</h3>
+<h3>Different Economic Realities</h3>
 
 <p>
 
-Many communities exceed state educational attainment averages by significant margins.
+The district includes
+highly affluent suburban communities
+alongside neighborhoods
+where practical support
+and economic opportunity
+remain important concerns.
+
+</p>
+
+<p>
+
+These differences create opportunities
+for generosity,
+community partnerships,
+shared resources,
+and ministries that strengthen
+relationships across economic circumstances.
+
+</p>
+
+<p>
+
+Demographic averages should not
+obscure the different experiences
+of households within
+the same community.
 
 </p>
 
 </div>
 
+
+<!-- CHANGING FAMILY STRUCTURES -->
+
 <div class="card accent-card">
 
-<h3>Growing Prosperity</h3>
+<h3>Changing Family Structures</h3>
 
 <p>
 
-Household income growth remains one of the strongest consistent characteristics throughout the district.
+Family households remain important
+throughout the district,
+but household structures
+vary significantly.
+
+</p>
+
+<p>
+
+Story Church serves a community
+where single-parent households
+represent the majority
+of families with children.
+
+</p>
+
+<p>
+
+Other communities demonstrate
+strong married-couple family households
+while also experiencing
+changes in parenting
+and household patterns.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for family discipleship,
+practical support,
+children and youth ministry,
+and relationship-centered care.
 
 </p>
 
 </div>
 
+
+<!-- SCHOOL-AGED POPULATION -->
+
 <div class="card accent-card">
 
-<h3>Diversity & Inclusion</h3>
+<h3>School-Aged Children & Family Ministry</h3>
 
 <p>
 
-Several congregations serve highly diverse communities and demonstrate strong opportunities for cross-cultural ministry.
+Several communities demonstrate
+important changes among
+school-aged children.
+
+</p>
+
+<p>
+
+Cuyahoga Falls First UMC
+and Story Church both serve
+communities where children ages 5–17
+are projected to become
+larger shares of residents.
+
+</p>
+
+<p>
+
+These trends invite churches
+to explore school partnerships,
+mentoring,
+children's ministry,
+youth discipleship,
+and family support.
+
+</p>
+
+</div>
+
+
+<!-- EDUCATIONAL ATTAINMENT -->
+
+<div class="card accent-card">
+
+<h3>Educational Attainment & Leadership Capacity</h3>
+
+<p>
+
+Many suburban communities
+demonstrate educational attainment
+and professional leadership capacity
+significantly above Ohio averages.
+
+</p>
+
+<p>
+
+These strengths may support
+vocational discipleship,
+leadership development,
+mentoring,
+community partnerships,
+and ministry innovation.
+
+</p>
+
+<p>
+
+Other communities may benefit
+from practical training,
+educational support,
+and accessible leadership development.
+
+</p>
+
+</div>
+
+
+<!-- CULTURAL DIVERSITY -->
+
+<div class="card accent-card">
+
+<h3>Cultural Diversity & Community Belonging</h3>
+
+<p>
+
+Several urban communities
+demonstrate significant
+racial and cultural diversity.
+
+</p>
+
+<p>
+
+These contexts create opportunities
+for inclusive hospitality,
+cross-cultural relationships,
+shared leadership,
+and community partnerships.
+
+</p>
+
+<p>
+
+Churches may benefit
+from listening to neighbors
+and developing ministries
+that reflect the experiences
+of the communities they serve.
+
+</p>
+
+</div>
+
+
+<!-- CHURCH MULTIPLICATION -->
+
+<div class="card accent-card">
+
+<h3>Church Multiplication & Contextual Ministry</h3>
+
+<p>
+
+Story Church demonstrates
+how ministry can develop
+through neighborhood relationships,
+practical care,
+and contextual worship.
+
+</p>
+
+<p>
+
+Its partnership with Rocky River UMC
+provides an example
+of shared resources
+supporting a distinct
+community ministry expression.
+
+</p>
+
+<p>
+
+These experiences may inform
+future church development
+and ministry partnerships.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY CARE -->
+
+<div class="card accent-card">
+
+<h3>Community Care & Existing Ministry Strengths</h3>
+
+<p>
+
+Many congregations already have
+ministries responding
+to important community needs.
+
+</p>
+
+<p>
+
+Food assistance,
+family support,
+educational programming,
+healing ministries,
+and neighborhood outreach
+provide existing foundations
+for deeper relationships.
+
+</p>
+
+<p>
+
+The opportunity may be
+to strengthen these ministries
+rather than simply
+creating additional programs.
 
 </p>
 
@@ -396,6 +1493,9 @@ Several congregations serve highly diverse communities and demonstrate strong op
 </div>
 
 </section>
+
+
+<!-- QUESTIONS WORTH EXPLORING -->
 
 <section class="section">
 
@@ -403,17 +1503,37 @@ Several congregations serve highly diverse communities and demonstrate strong op
 
 <div class="grid">
 
+
+<!-- DEVELOP LEADERS -->
+
 <div class="card accent-card">
 
 <h3>How Can We Develop Future Leaders?</h3>
 
 <p>
 
-How might churches leverage exceptional educational attainment and leadership capacity to form future ministry leaders?
+How might churches leverage
+educational attainment,
+professional expertise,
+community experience,
+and leadership capacity
+to form future ministry leaders?
+
+</p>
+
+<p>
+
+What opportunities exist
+for mentoring and shared
+leadership development
+across congregations?
 
 </p>
 
 </div>
+
+
+<!-- BRIDGE GENERATIONS -->
 
 <div class="card accent-card">
 
@@ -421,11 +1541,21 @@ How might churches leverage exceptional educational attainment and leadership ca
 
 <p>
 
-What opportunities exist for mentoring relationships between younger adults and growing retirement-age populations?
+As retirement-age populations increase,
+what opportunities exist
+for mentoring,
+caregiving,
+shared ministry,
+and relationships
+between older adults
+and younger generations?
 
 </p>
 
 </div>
+
+
+<!-- STRENGTHEN FAMILIES -->
 
 <div class="card accent-card">
 
@@ -433,19 +1563,229 @@ What opportunities exist for mentoring relationships between younger adults and 
 
 <p>
 
-What discipleship pathways best support family life in a rapidly changing culture?
+What discipleship pathways
+and support systems
+best serve the different
+family structures represented
+throughout the district?
+
+</p>
+
+<p>
+
+How might churches connect
+children's ministry,
+youth discipleship,
+parenting support,
+and community partnerships?
 
 </p>
 
 </div>
 
+
+<!-- COMMUNITY CARE -->
+
 <div class="card accent-card">
 
-<h3>How Can We Engage Communities?</h3>
+<h3>How Can We Deepen Community Care?</h3>
 
 <p>
 
-What ministry approaches best connect worship, discipleship, justice, outreach, and neighborhood engagement?
+What opportunities exist
+to strengthen practical support
+for families,
+older adults,
+and neighbors navigating
+life transitions?
+
+</p>
+
+<p>
+
+How might congregations
+build deeper relationships
+through food assistance,
+educational programs,
+healing ministries,
+and community partnerships?
+
+</p>
+
+</div>
+
+
+<!-- CULTURAL RELATIONSHIPS -->
+
+<div class="card accent-card">
+
+<h3>How Can We Build Cross-Cultural Relationships?</h3>
+
+<p>
+
+What opportunities exist
+to strengthen relationships
+across racial,
+cultural,
+generational,
+and economic differences?
+
+</p>
+
+<p>
+
+How might churches learn
+from congregations
+already demonstrating
+inclusive hospitality
+and culturally responsive ministry?
+
+</p>
+
+</div>
+
+
+<!-- YOUNG ADULTS -->
+
+<div class="card accent-card">
+
+<h3>How Can We Engage Young Adults?</h3>
+
+<p>
+
+What opportunities exist
+to help students,
+young professionals,
+and emerging adults
+explore faith,
+vocation,
+relationships,
+and purpose?
+
+</p>
+
+<p>
+
+How might campus ministry
+and community partnerships
+strengthen these connections?
+
+</p>
+
+</div>
+
+
+<!-- MULTIPLICATION -->
+
+<div class="card accent-card">
+
+<h3>How Can We Multiply Ministry?</h3>
+
+<p>
+
+What lessons from Story Church
+and Rocky River UMC
+might strengthen future
+church development efforts?
+
+</p>
+
+<p>
+
+How can established congregations
+participate in developing
+new expressions
+of Christian community?
+
+</p>
+
+</div>
+
+
+<!-- COLLABORATION -->
+
+<div class="card accent-card">
+
+<h3>How Can Churches Share Their Strengths?</h3>
+
+<p>
+
+What opportunities exist
+for congregations
+with professional expertise,
+financial resources,
+educational ministries,
+cultural knowledge,
+and strong neighborhood relationships
+to collaborate?
+
+</p>
+
+<p>
+
+How might shared learning,
+mentoring,
+volunteer partnerships,
+and ministry collaboration
+strengthen the wider district?
+
+</p>
+
+</div>
+
+
+<!-- STORIES -->
+
+<div class="card accent-card">
+
+<h3>What Stories Need to Be Told?</h3>
+
+<p>
+
+How are lives being transformed
+through worship,
+discipleship,
+community care,
+education,
+music,
+and neighborhood engagement?
+
+</p>
+
+<p>
+
+What stories might help
+neighbors better understand
+the ways congregations
+are serving their communities?
+
+</p>
+
+</div>
+
+
+<!-- DISCERNMENT -->
+
+<div class="card accent-card">
+
+<h3>Where Is God Already at Work?</h3>
+
+<p>
+
+How can churches strengthen
+existing ministry relationships
+while remaining attentive
+to changing community realities?
+
+</p>
+
+<p>
+
+What new opportunities
+might emerge through prayer,
+listening,
+and collaboration
+with neighbors?
 
 </p>
 
@@ -454,6 +1794,58 @@ What ministry approaches best connect worship, discipleship, justice, outreach, 
 </div>
 
 </section>
+
+
+<!-- DISTRICT LEADERSHIP REFLECTION -->
+
+<section class="section">
+
+<div class="card reflection">
+
+<h2>District Leadership Reflection</h2>
+
+<p>
+
+<strong>
+
+How might the Northern Waters District
+build on the diverse strengths
+of its congregations
+to deepen discipleship,
+strengthen families,
+connect generations,
+develop leaders,
+expand community care,
+and multiply ministry
+across different mission fields?
+
+</strong>
+
+</p>
+
+<p>
+
+The district's greatest opportunity
+may emerge not from asking
+every congregation
+to pursue the same strategy,
+but from helping churches
+recognize their unique contexts
+while discovering where
+shared learning,
+relationships,
+and collaboration
+might strengthen
+their collective witness.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CHURCH PROFILES -->
 
 <section class="section">
 
@@ -463,48 +1855,91 @@ What ministry approaches best connect worship, discipleship, justice, outreach, 
 
 <p>
 
-Explore the completed church and community profiles throughout the district.
+Explore the detailed community profiles,
+demographic insights,
+ministry opportunities,
+and website reviews
+for congregations represented
+throughout the district.
 
 </p>
 
-<a class="button" href="aldersgate.html">Aldersgate UMC</a>
+<a class="button" href="aldersgate.html">
+Aldersgate UMC
+</a>
 
-<a class="button" href="avon.html">Avon UMC</a>
+<a class="button" href="avon.html">
+Avon UMC
+</a>
 
-<a class="button" href="berea.html">United Methodist Church of Berea</a>
+<a class="button" href="centenary.html">
+Centenary UMC
+</a>
 
-<a class="button" href="centenary.html">Centenary UMC</a>
+<a class="button" href="church-of-the-saviour.html">
+Church of the Saviour
+</a>
 
-<a class="button" href="church-of-the-saviour.html">Church of the Saviour</a>
+<a class="button" href="cuyahoga-falls-first.html">
+Cuyahoga Falls First UMC
+</a>
 
-<a class="button" href="garfield-memorial.html">Garfield Memorial UMC</a>
+<a class="button" href="garfield-memorial.html">
+Garfield Memorial UMC
+</a>
 
-<a class="button" href="mayfield.html">Mayfield UMC</a>
+<a class="button" href="mayfield.html">
+Mayfield UMC
+</a>
 
-<a class="button" href="mentor.html">Mentor UMC</a>
+<a class="button" href="mentor.html">
+Mentor UMC
+</a>
 
-<a class="button" href="montrose-zion.html">Montrose-Zion UMC</a>
+<a class="button" href="montrose-zion.html">
+Montrose-Zion UMC
+</a>
 
-<a class="button" href="rocky-river.html">Rocky River UMC</a>
+<a class="button" href="rocky-river.html">
+Rocky River UMC
+</a>
 
-<a class="button" href="strongsville.html">Strongsville UMC</a>
+<a class="button" href="story-church.html">
+Story Church
+</a>
 
-<a class="button" href="kent.html">United Methodist Church of Kent</a>
+<a class="button" href="strongsville.html">
+Strongsville UMC
+</a>
 
-<a class="button" href="wilson.html">Wilson UMC</a>
+<a class="button" href="berea.html">
+United Methodist Church of Berea
+</a>
+
+<a class="button" href="kent.html">
+United Methodist Church of Kent
+</a>
+
+<a class="button" href="wilson.html">
+Wilson UMC
+</a>
 
 </div>
 
 </section>
 
-</div>
+<!-- FOOTER -->
 
 <footer>
 
-Church & Community Insights<br>
+Multiply Ohio Church & Community Insights
+
+<br>
+
 Northern Waters District
 
 </footer>
 
 </body>
+
 </html>
