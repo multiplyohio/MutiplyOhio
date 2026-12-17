@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -9,120 +11,171 @@
 <style>
 
 :root{
-  --navy:#14395b;
-  --blue:#2f6ca3;
-  --light:#f5f7fa;
-  --white:#ffffff;
-  --text:#333333;
+    --navy:#14395b;
+    --blue:#2f6ca3;
+    --light:#f5f7fa;
+    --white:#ffffff;
+    --text:#333333;
 }
 
 *{
-  box-sizing:border-box;
+    box-sizing:border-box;
 }
 
 body{
-  margin:0;
-  font-family:Segoe UI,Arial,sans-serif;
-  background:var(--light);
-  color:var(--text);
-  line-height:1.6;
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--light);
+    color:var(--text);
+    line-height:1.6;
 }
 
 .hero{
-  background:linear-gradient(135deg,#14395b,#2f6ca3);
-  color:white;
-  padding:80px 30px;
+    background:linear-gradient(135deg,#14395b,#2f6ca3);
+    color:white;
+    padding:80px 30px;
 }
 
 .hero-content{
-  max-width:1200px;
-  margin:auto;
+    max-width:1200px;
+    margin:auto;
 }
 
 .hero h1{
-  font-size:3rem;
-  margin-bottom:10px;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:1.15rem;
+    line-height:1.7;
 }
 
 .container{
-  max-width:1200px;
-  margin:auto;
-  padding:40px 20px;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
 }
 
 .section{
-  margin-bottom:50px;
+    margin-bottom:50px;
 }
 
 .section-title{
-  color:#14395b;
-  font-size:2rem;
-  margin-bottom:20px;
+    color:#14395b;
+    font-size:2rem;
+    margin-bottom:20px;
 }
 
 .metric-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
 }
 
 .metric{
-  background:white;
-  border-radius:14px;
-  padding:25px;
-  text-align:center;
-  box-shadow:0 4px 12px rgba(0,0,0,.08);
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
 }
 
 .metric-number{
-  font-size:2rem;
-  font-weight:700;
-  color:#14395b;
+    font-size:2rem;
+    font-weight:700;
+    color:#14395b;
 }
 
 .grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
 }
 
 .card{
-  background:white;
-  padding:25px;
-  border-radius:14px;
-  box-shadow:0 4px 12px rgba(0,0,0,.08);
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#14395b;
+    margin-top:0;
 }
 
 .accent-card{
-  border-left:6px solid #2f6ca3;
+    border-left:6px solid #2f6ca3;
 }
 
 .executive{
-  background:#14395b;
-  color:white;
+    background:#14395b;
+    color:white;
 }
 
 .executive h2{
-  color:white;
+    color:white;
 }
 
 .button{
-  display:inline-block;
-  margin:8px;
-  padding:12px 18px;
-  background:#2f6ca3;
-  color:white;
-  text-decoration:none;
-  border-radius:8px;
-  font-weight:600;
+    display:inline-block;
+    margin:8px;
+    padding:12px 18px;
+    background:#2f6ca3;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.button:hover{
+    background:#14395b;
+}
+
+.button:focus-visible{
+    outline:3px solid #e5a83b;
+    outline-offset:3px;
+}
+
+.reflection{
+    background:#edf5fb;
+    border-left:6px solid #2f6ca3;
+}
+
+.source-note{
+    font-size:.9rem;
+    color:#666666;
 }
 
 footer{
-  background:#14395b;
-  color:white;
-  text-align:center;
-  padding:30px;
-  margin-top:60px;
+    background:#14395b;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+@media(max-width:600px){
+
+    .hero{
+        padding:45px 20px;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .section-title{
+        font-size:1.7rem;
+    }
+
+    .grid,
+    .metric-grid{
+        grid-template-columns:1fr;
+    }
+
 }
 
 </style>
@@ -130,6 +183,9 @@ footer{
 </head>
 
 <body>
+
+
+<!-- HERO SECTION -->
 
 <section class="hero">
 
@@ -143,11 +199,14 @@ Church & Community Insights Dashboard
 
 <br><br>
 
-Understanding suburban growth communities,
-small-city ministry contexts,
-family formation,
+Understanding suburban growth,
+small-city and regional ministry,
+cultural diversity,
+family discipleship,
+community care,
 leadership development,
-and discipleship opportunities across the district.
+and opportunities for collaboration
+across the district.
 
 </p>
 
@@ -155,7 +214,11 @@ and discipleship opportunities across the district.
 
 </section>
 
+
 <div class="container">
+
+
+<!-- DISTRICT EXECUTIVE INSIGHT -->
 
 <section class="section">
 
@@ -165,17 +228,97 @@ and discipleship opportunities across the district.
 
 <p>
 
-The West Plains District represents a blend of growing suburban communities and stable small-city ministry contexts.
+The West Plains District represents a diverse
+collection of ministry environments,
+including growing suburban communities,
+established small cities,
+rural and regional communities,
+and culturally diverse neighborhoods.
 
-Across the district, churches serve communities characterized by strong family households, increasing retirement-age adults, rising educational attainment, and significant opportunities for discipleship and leadership development.
+</p>
 
-While Bucyrus UMC serves a more rural-regional context and Gay Street UMC ministers within a growing small-city environment, Medina UMC represents one of the strongest suburban growth corridors in the region. Together these churches reveal a district rich with opportunities for family discipleship, intergenerational ministry, leadership development, and community engagement.
+<p>
+
+The congregations represented in this showcase
+serve communities experiencing different
+patterns of population change,
+household development,
+educational attainment,
+economic opportunity,
+and cultural diversity.
+
+</p>
+
+<p>
+
+Medina UMC serves a growing,
+highly educated suburban community
+with substantial professional leadership
+capacity and strong family households.
+
+</p>
+
+<p>
+
+Gay Street UMC serves a growing small-city
+community where hospitality,
+family relationships,
+and community belonging
+remain important opportunities.
+
+</p>
+
+<p>
+
+Bucyrus UMC serves a regional community
+characterized by strong local relationships,
+working-class values,
+changing family structures,
+and increasing retirement-age populations.
+
+</p>
+
+<p>
+
+Lorain Lighthouse UMC serves a culturally
+diverse community where practical support,
+family care, healing ministries,
+and cross-cultural relationships
+represent significant ministry opportunities.
+
+</p>
+
+<p>
+
+Across these different settings,
+several themes emerge consistently:
+
+family discipleship,
+intergenerational relationships,
+senior adult engagement,
+leadership development,
+community care,
+and meaningful partnerships.
+
+</p>
+
+<p>
+
+The district's greatest opportunity
+may emerge through helping congregations
+recognize their unique strengths
+while discovering how shared learning,
+resources, and collaboration
+can strengthen their collective witness.
 
 </p>
 
 </div>
 
 </section>
+
+
+<!-- DISTRICT SNAPSHOT -->
 
 <section class="section">
 
@@ -184,28 +327,52 @@ While Bucyrus UMC serves a more rural-regional context and Gay Street UMC minist
 <div class="metric-grid">
 
 <div class="metric">
-<div class="metric-number">3</div>
+
+<div class="metric-number">4</div>
+
 Churches Profiled
+
 </div>
 
 <div class="metric">
+
 <div class="metric-number">Families</div>
-Primary Theme
+
+Shared Ministry Opportunity
+
 </div>
 
 <div class="metric">
+
 <div class="metric-number">65+</div>
-Fastest Growing Segment
+
+Growing Population Segment
+
 </div>
 
 <div class="metric">
-<div class="metric-number">Growth</div>
-Emerging Opportunity
+
+<div class="metric-number">Diverse</div>
+
+Community Contexts
+
 </div>
 
 </div>
+
+<p class="source-note">
+
+These figures describe congregations and
+community contexts represented in the
+Multiply Ohio Showcase, not the total
+number of churches in the district.
+
+</p>
 
 </section>
+
+
+<!-- MINISTRY CONTEXTS -->
 
 <section class="section">
 
@@ -213,43 +380,187 @@ Emerging Opportunity
 
 <div class="grid">
 
+
+<!-- SUBURBAN GROWTH -->
+
 <div class="card accent-card">
 
-<h3>Suburban Growth Community</h3>
+<h3>Suburban Growth Communities</h3>
 
 <p>
 
 Represented by <strong>Medina UMC</strong>.
 
-A rapidly growing and highly educated community characterized by leadership capacity, family stability, and strong household income growth.
+</p>
+
+<p>
+
+This community demonstrates
+population growth,
+exceptional educational attainment,
+strong family households,
+significant professional leadership capacity,
+and increasing household income.
+
+</p>
+
+<p>
+
+These characteristics create opportunities
+for family discipleship,
+children and youth ministry,
+leadership development,
+small groups,
+and community engagement.
+
+</p>
+
+<p>
+
+The congregation's existing emphasis
+on discipleship and spiritual formation
+provides a foundation for helping
+residents connect faith with family life,
+vocation, and meaningful service.
 
 </p>
 
 </div>
 
+
+<!-- GROWING SMALL CITY -->
+
 <div class="card accent-card">
 
-<h3>Growing Small-City Community</h3>
+<h3>Growing Small-City Communities</h3>
 
 <p>
 
 Represented by <strong>Gay Street UMC</strong>.
 
-A community experiencing population growth, family formation, retirement growth, and educational influence.
+</p>
+
+<p>
+
+The Mount Vernon community demonstrates
+population growth,
+strong neighborhood identity,
+increasing middle-life households,
+and a significant retirement-age population.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for hospitality,
+family discipleship,
+intergenerational ministry,
+and relationship-centered community engagement.
+
+</p>
+
+<p>
+
+The congregation's location
+and commitment to belonging
+provide opportunities to connect
+with residents across different
+life stages and backgrounds.
 
 </p>
 
 </div>
 
+
+<!-- RURAL REGIONAL -->
+
 <div class="card accent-card">
 
-<h3>Regional Community</h3>
+<h3>Rural & Regional Communities</h3>
 
 <p>
 
 Represented by <strong>Bucyrus UMC</strong>.
 
-A family-centered mission field shaped by retirement growth, practical community values, and strong local relationships.
+</p>
+
+<p>
+
+This mission field is shaped
+by long-standing community relationships,
+working-class occupations,
+family identity,
+and significant retirement growth.
+
+</p>
+
+<p>
+
+Population decline and changing
+family structures create opportunities
+for practical support,
+mentoring,
+senior adult engagement,
+and intergenerational discipleship.
+
+</p>
+
+<p>
+
+Ministry approaches rooted in
+authentic relationships,
+local trust,
+and practical care
+may be particularly meaningful.
+
+</p>
+
+</div>
+
+
+<!-- URBAN MULTICULTURAL -->
+
+<div class="card accent-card">
+
+<h3>Urban & Multicultural Communities</h3>
+
+<p>
+
+Represented by <strong>Lorain Lighthouse UMC</strong>.
+
+</p>
+
+<p>
+
+The surrounding community includes
+significant racial and cultural diversity,
+a strong working-class presence,
+changing family structures,
+and growing retirement-age populations.
+
+</p>
+
+<p>
+
+Nearly one-quarter of residents
+identify as Hispanic or Latino,
+creating opportunities for
+cross-cultural relationships
+and inclusive community engagement.
+
+</p>
+
+<p>
+
+The congregation's existing ministries
+in food assistance,
+clothing support,
+health services,
+grief care,
+and discipleship
+provide meaningful connections
+with surrounding households.
 
 </p>
 
@@ -258,6 +569,9 @@ A family-centered mission field shaped by retirement growth, practical community
 </div>
 
 </section>
+
+
+<!-- DISTRICT-WIDE MINISTRY OPPORTUNITIES -->
 
 <section class="section">
 
@@ -265,49 +579,320 @@ A family-centered mission field shaped by retirement growth, practical community
 
 <div class="grid">
 
+
+<!-- FAMILY DISCIPLESHIP -->
+
 <div class="card accent-card">
 
-<h3>Family Discipleship</h3>
+<h3>Family & Next-Generation Discipleship</h3>
 
 <p>
 
-Strong family households remain one of the most consistent characteristics across all three ministry settings.
+Family discipleship remains an important
+opportunity throughout the district,
+although household structures
+and family circumstances differ
+significantly between communities.
+
+</p>
+
+<p>
+
+Medina UMC serves a community
+with strong family stability
+and substantial opportunities
+for children and youth ministry.
+
+</p>
+
+<p>
+
+Gay Street UMC and Bucyrus UMC
+serve communities where family relationships,
+mentoring,
+and practical support
+remain important.
+
+</p>
+
+<p>
+
+Lorain Lighthouse UMC serves a community
+where single-parent households
+represent the majority of families
+with children.
+
+</p>
+
+<p>
+
+These different realities suggest
+the importance of family ministries
+that respond to local circumstances
+while helping households grow
+in faith and meaningful relationships.
 
 </p>
 
 </div>
 
+
+<!-- INTERGENERATIONAL MINISTRY -->
+
 <div class="card accent-card">
 
-<h3>Leadership Development</h3>
+<h3>Intergenerational Ministry & Senior Adult Engagement</h3>
 
 <p>
 
-Educational attainment and professional influence create substantial potential for leadership formation throughout the district.
+Increasing retirement-age populations
+represent one of the strongest
+shared demographic trends
+across the four study areas.
+
+</p>
+
+<p>
+
+This creates opportunities
+to connect older adults
+with children,
+youth,
+families,
+and emerging leaders.
+
+</p>
+
+<p>
+
+Mentoring,
+caregiving,
+purposeful retirement,
+shared service,
+and spiritual formation
+can strengthen relationships
+across generations.
+
+</p>
+
+<p>
+
+Churches may also discover opportunities
+for older adults to contribute
+their experience and gifts
+through leadership,
+community service,
+and discipleship.
 
 </p>
 
 </div>
 
+
+<!-- LEADERSHIP DEVELOPMENT -->
+
 <div class="card accent-card">
 
-<h3>Intergenerational Ministry</h3>
+<h3>Leadership Development & Faith in Everyday Life</h3>
 
 <p>
 
-Retirement-age adults continue increasing while younger adults and families remain important opportunities for ministry engagement.
+Educational attainment and professional
+leadership capacity vary across the district,
+creating different opportunities
+for developing ministry leaders.
+
+</p>
+
+<p>
+
+Medina UMC serves a community
+with exceptional educational attainment
+and professional influence.
+
+</p>
+
+<p>
+
+Other congregations may discover
+leadership potential through
+local relationships,
+volunteer service,
+mentoring,
+and community participation.
+
+</p>
+
+<p>
+
+Leadership development should recognize
+the different experiences,
+skills,
+and gifts present
+within each mission field.
+
+</p>
+
+<p>
+
+Shared leadership training
+and mentoring partnerships
+may also strengthen congregations
+throughout the district.
 
 </p>
 
 </div>
 
+
+<!-- COMMUNITY CARE -->
+
 <div class="card accent-card">
 
-<h3>Community Belonging</h3>
+<h3>Community Care & Practical Support</h3>
 
 <p>
 
-Each congregation serves communities where relationships, hospitality, and meaningful connection continue to matter deeply.
+Several communities demonstrate
+changing family structures,
+economic differences,
+and opportunities for
+practical support.
+
+</p>
+
+<p>
+
+Lorain Lighthouse UMC provides
+a strong example through
+its food pantry,
+clothing assistance,
+parish nursing,
+GriefShare,
+and visitation ministries.
+
+</p>
+
+<p>
+
+Bucyrus UMC and Gay Street UMC
+also serve communities where
+relationship-centered care
+and family support
+may be particularly meaningful.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for compassionate ministry
+that responds to everyday needs
+while strengthening relationships
+with neighbors.
+
+</p>
+
+</div>
+
+
+<!-- CROSS CULTURAL -->
+
+<div class="card accent-card">
+
+<h3>Cross-Cultural Relationships & Inclusive Ministry</h3>
+
+<p>
+
+The district includes communities
+with different racial,
+ethnic,
+cultural,
+and economic characteristics.
+
+</p>
+
+<p>
+
+Lorain Lighthouse UMC provides
+a particularly strong opportunity
+for culturally responsive ministry
+because of the significant
+Hispanic and Latino population
+surrounding its campus.
+
+</p>
+
+<p>
+
+These realities invite churches
+to strengthen inclusive hospitality,
+develop relationships with
+community organizations,
+and create opportunities
+for shared leadership.
+
+</p>
+
+<p>
+
+Cross-cultural learning
+may also help congregations
+better understand the experiences
+of neighbors throughout
+the wider district.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY PARTNERSHIPS -->
+
+<div class="card accent-card">
+
+<h3>Community Partnerships & Shared Resources</h3>
+
+<p>
+
+The district includes congregations
+with different strengths,
+including professional expertise,
+financial resources,
+community relationships,
+cultural knowledge,
+and practical ministry experience.
+
+</p>
+
+<p>
+
+These resources create opportunities
+for shared learning,
+volunteer partnerships,
+leadership development,
+and collaborative ministry.
+
+</p>
+
+<p>
+
+Churches may discover that
+working together allows them
+to respond to community opportunities
+that would be difficult
+to address individually.
+
+</p>
+
+<p>
+
+The goal is not to make
+every congregation pursue
+the same ministry strategy,
+but to recognize how
+different strengths may
+complement one another.
 
 </p>
 
@@ -316,6 +901,9 @@ Each congregation serves communities where relationships, hospitality, and meani
 </div>
 
 </section>
+
+
+<!-- EMERGING TRENDS -->
 
 <section class="section">
 
@@ -323,49 +911,215 @@ Each congregation serves communities where relationships, hospitality, and meani
 
 <div class="grid">
 
+
+<!-- RETIREMENT GROWTH -->
+
 <div class="card accent-card">
 
 <h3>Retirement Growth</h3>
 
 <p>
 
-Adults age 65 and older represent one of the strongest and most consistent demographic trends throughout the district.
+Adults age 65 and older
+are becoming larger shares
+of the population
+across the communities studied.
+
+</p>
+
+<p>
+
+This creates opportunities
+for senior adult engagement,
+mentoring,
+caregiving,
+and relationships
+across generations.
 
 </p>
 
 </div>
 
+
+<!-- POPULATION CHANGE -->
+
 <div class="card accent-card">
 
-<h3>Population Stability and Growth</h3>
+<h3>Different Patterns of Population Change</h3>
 
 <p>
 
-While some communities remain stable, areas such as Medina and Mount Vernon continue experiencing measurable population growth.
+Medina and Mount Vernon
+demonstrate measurable
+population growth.
+
+</p>
+
+<p>
+
+Bucyrus is experiencing
+population decline,
+while Lorain Lighthouse's
+surrounding community
+is projected to remain
+relatively stable
+with a slight decline.
+
+</p>
+
+<p>
+
+These differences reinforce
+the importance of developing
+ministry approaches
+that respond to each
+community's circumstances.
 
 </p>
 
 </div>
 
+
+<!-- FAMILY STRUCTURES -->
+
 <div class="card accent-card">
 
-<h3>Educational Attainment</h3>
+<h3>Changing Family Structures</h3>
 
 <p>
 
-Educational attainment continues increasing across much of the district, especially within suburban environments.
+Family households remain important
+throughout the district,
+but household structures
+vary significantly.
+
+</p>
+
+<p>
+
+Medina demonstrates strong
+married-couple family households,
+while Lorain Lighthouse serves
+a community where single-parent
+households represent the majority
+of families with children.
+
+</p>
+
+<p>
+
+These differences create opportunities
+for intentional family support,
+parenting resources,
+children and youth ministry,
+and relationship-centered care.
 
 </p>
 
 </div>
 
+
+<!-- EDUCATION -->
+
 <div class="card accent-card">
 
-<h3>Changing Family Dynamics</h3>
+<h3>Educational Attainment & Leadership Capacity</h3>
 
 <p>
 
-Communities continue experiencing shifts in household structure, creating opportunities for intentional relationship-based ministry.
+Educational attainment continues
+increasing across several communities,
+although levels vary considerably.
+
+</p>
+
+<p>
+
+Medina demonstrates particularly
+strong educational attainment
+and professional leadership capacity.
+
+</p>
+
+<p>
+
+Other communities may benefit
+from practical training,
+mentoring,
+vocational support,
+and accessible leadership development.
+
+</p>
+
+</div>
+
+
+<!-- ECONOMIC DIFFERENCES -->
+
+<div class="card accent-card">
+
+<h3>Increasing Income & Economic Differences</h3>
+
+<p>
+
+Household income is projected
+to increase across the
+communities represented.
+
+</p>
+
+<p>
+
+However, economic resources
+are not distributed equally
+within or between communities.
+
+</p>
+
+<p>
+
+These differences create opportunities
+for generosity,
+community partnerships,
+practical support,
+and ministries that strengthen
+relationships across economic circumstances.
+
+</p>
+
+</div>
+
+
+<!-- CULTURAL DIVERSITY -->
+
+<div class="card accent-card">
+
+<h3>Cultural Diversity & Community Belonging</h3>
+
+<p>
+
+The district includes communities
+with different cultural identities,
+neighborhood histories,
+and experiences.
+
+</p>
+
+<p>
+
+Lorain Lighthouse demonstrates
+particularly significant
+Hispanic and Latino representation.
+
+</p>
+
+<p>
+
+These contexts create opportunities
+for inclusive hospitality,
+cross-cultural relationships,
+shared leadership,
+and community partnerships.
 
 </p>
 
@@ -374,6 +1128,9 @@ Communities continue experiencing shifts in household structure, creating opport
 </div>
 
 </section>
+
+
+<!-- QUESTIONS WORTH EXPLORING -->
 
 <section class="section">
 
@@ -381,29 +1138,37 @@ Communities continue experiencing shifts in household structure, creating opport
 
 <div class="grid">
 
+
+<!-- FAMILY SUPPORT -->
+
 <div class="card accent-card">
 
 <h3>How Can We Strengthen Families?</h3>
 
 <p>
 
-What discipleship pathways best support thriving families in changing community environments?
+What discipleship pathways
+and support systems
+best serve the different
+family structures represented
+throughout the district?
 
 </p>
-
-</div>
-
-<div class="card accent-card">
-
-<h3>How Can We Develop Leaders?</h3>
 
 <p>
 
-How might churches help emerging leaders connect faith, vocation, and community impact?
+How might churches connect
+children's ministry,
+youth discipleship,
+parenting support,
+and community partnerships?
 
 </p>
 
 </div>
+
+
+<!-- SENIOR ADULTS -->
 
 <div class="card accent-card">
 
@@ -411,19 +1176,193 @@ How might churches help emerging leaders connect faith, vocation, and community 
 
 <p>
 
-What opportunities exist for mentoring, service, and purposeful retirement ministry?
+What opportunities exist
+for mentoring,
+leadership,
+service,
+caregiving,
+and purposeful retirement?
+
+</p>
+
+<p>
+
+How might older adults
+become intentional partners
+in developing younger generations?
 
 </p>
 
 </div>
 
+
+<!-- LEADERSHIP -->
+
 <div class="card accent-card">
 
-<h3>How Can We Deepen Community Relationships?</h3>
+<h3>How Can We Develop Leaders?</h3>
 
 <p>
 
-What ministries best create belonging, trust, and meaningful connection throughout the district?
+How might churches recognize
+and develop leadership gifts
+across different educational,
+professional,
+and community backgrounds?
+
+</p>
+
+<p>
+
+What opportunities exist
+for shared leadership training
+and mentoring across congregations?
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY CARE -->
+
+<div class="card accent-card">
+
+<h3>How Can We Deepen Community Care?</h3>
+
+<p>
+
+What opportunities exist
+to strengthen practical support
+for families,
+older adults,
+and neighbors navigating
+life transitions?
+
+</p>
+
+<p>
+
+How might churches build
+relationships through
+food assistance,
+health ministries,
+grief support,
+and community partnerships?
+
+</p>
+
+</div>
+
+
+<!-- CROSS CULTURAL -->
+
+<div class="card accent-card">
+
+<h3>How Can We Build Cross-Cultural Relationships?</h3>
+
+<p>
+
+What opportunities exist
+to strengthen relationships
+across cultural,
+racial,
+and economic differences?
+
+</p>
+
+<p>
+
+How might congregations learn
+from communities and ministries
+already demonstrating
+inclusive hospitality
+and culturally responsive service?
+
+</p>
+
+</div>
+
+
+<!-- COLLABORATION -->
+
+<div class="card accent-card">
+
+<h3>How Can Churches Share Their Strengths?</h3>
+
+<p>
+
+What opportunities exist
+for congregations with
+professional expertise,
+financial resources,
+cultural knowledge,
+and strong neighborhood relationships
+to collaborate?
+
+</p>
+
+<p>
+
+How might shared learning,
+mentoring,
+volunteer partnerships,
+and ministry collaboration
+strengthen the wider district?
+
+</p>
+
+</div>
+
+
+<!-- STORIES -->
+
+<div class="card accent-card">
+
+<h3>What Stories Need to Be Told?</h3>
+
+<p>
+
+How are lives being transformed
+through worship,
+discipleship,
+care ministries,
+and community engagement?
+
+</p>
+
+<p>
+
+What stories might help
+neighbors better understand
+the ways congregations
+are serving their communities?
+
+</p>
+
+</div>
+
+
+<!-- DISCERNMENT -->
+
+<div class="card accent-card">
+
+<h3>Where Is God Already at Work?</h3>
+
+<p>
+
+How can churches strengthen
+existing ministry relationships
+while remaining attentive
+to changing community realities?
+
+</p>
+
+<p>
+
+What new opportunities
+might emerge through prayer,
+listening,
+and collaboration with neighbors?
 
 </p>
 
@@ -432,6 +1371,53 @@ What ministries best create belonging, trust, and meaningful connection througho
 </div>
 
 </section>
+
+
+<!-- DISTRICT LEADERSHIP REFLECTION -->
+
+<section class="section">
+
+<div class="card reflection">
+
+<h2>District Leadership Reflection</h2>
+
+<p>
+
+<strong>
+
+How might the West Plains District
+build on the diverse strengths
+of its congregations to deepen discipleship,
+strengthen families,
+connect generations,
+develop leaders,
+and expand meaningful community relationships
+across different mission fields?
+
+</strong>
+
+</p>
+
+<p>
+
+The district's greatest opportunity
+may emerge not from asking
+every congregation to pursue
+the same ministry strategy,
+but from helping churches
+recognize their unique contexts
+while discovering where
+shared learning and collaboration
+might strengthen their collective witness.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CHURCH PROFILES -->
 
 <section class="section">
 
@@ -441,7 +1427,12 @@ What ministries best create belonging, trust, and meaningful connection througho
 
 <p>
 
-Explore detailed demographic and ministry profiles throughout the district.
+Explore the detailed community profiles,
+demographic insights,
+ministry opportunities,
+and website reviews
+for congregations represented
+throughout the district.
 
 </p>
 
@@ -457,6 +1448,12 @@ Gay Street UMC
 
 </a>
 
+<a class="button" href="lorain-lighthouse.html">
+
+Lorain Lighthouse UMC
+
+</a>
+
 <a class="button" href="medina.html">
 
 Medina UMC
@@ -467,7 +1464,7 @@ Medina UMC
 
 </section>
 
-</div>
+<!-- FOOTER -->
 
 <footer>
 
@@ -480,4 +1477,5 @@ West Plains District
 </footer>
 
 </body>
+
 </html>
