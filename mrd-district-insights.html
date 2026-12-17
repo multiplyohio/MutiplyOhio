@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -42,6 +44,12 @@ body{
 .hero h1{
     font-size:3rem;
     margin-bottom:10px;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:1.15rem;
+    line-height:1.7;
 }
 
 .container{
@@ -93,6 +101,11 @@ body{
     box-shadow:0 4px 12px rgba(0,0,0,.08);
 }
 
+.card h3{
+    color:#14395b;
+    margin-top:0;
+}
+
 .accent-card{
     border-left:6px solid #2f6ca3;
 }
@@ -117,6 +130,25 @@ body{
     font-weight:600;
 }
 
+.button:hover{
+    background:#14395b;
+}
+
+.button:focus-visible{
+    outline:3px solid #e5a83b;
+    outline-offset:3px;
+}
+
+.reflection{
+    background:#edf5fb;
+    border-left:6px solid #2f6ca3;
+}
+
+.source-note{
+    font-size:.9rem;
+    color:#666666;
+}
+
 footer{
     background:#14395b;
     color:white;
@@ -125,11 +157,35 @@ footer{
     margin-top:60px;
 }
 
+@media(max-width:600px){
+
+    .hero{
+        padding:45px 20px;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .section-title{
+        font-size:1.7rem;
+    }
+
+    .grid,
+    .metric-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
 </style>
 
 </head>
 
 <body>
+
+
+<!-- HERO SECTION -->
 
 <section class="hero">
 
@@ -143,9 +199,10 @@ Church & Community Insights Dashboard
 
 <br><br>
 
-Understanding family life, educational attainment,
-leadership capacity, community engagement,
-and ministry opportunities across Northwest Ohio.
+Understanding family life, demographic change,
+educational attainment, community care,
+intergenerational ministry, and opportunities
+for meaningful collaboration across Northwest Ohio.
 
 </p>
 
@@ -153,7 +210,11 @@ and ministry opportunities across Northwest Ohio.
 
 </section>
 
+
 <div class="container">
+
+
+<!-- DISTRICT EXECUTIVE INSIGHT -->
 
 <section class="section">
 
@@ -163,15 +224,68 @@ and ministry opportunities across Northwest Ohio.
 
 <p>
 
-The Maumee River District currently includes one completed profile within the Church & Community Insights showcase.
+The Maumee River District includes a variety
+of community contexts, from established
+small-city neighborhoods to urban and
+suburban communities experiencing
+significant demographic change.
 
-While additional district profiles may be added in the future, <strong>St. Marks UMC</strong> offers a strong example of a community characterized by family stability, educational attainment, increasing retirement-age adults, and meaningful opportunities for discipleship and leadership development.
+</p>
+
+<p>
+
+The two congregations represented in this
+showcase demonstrate different community
+realities while revealing several shared
+opportunities for ministry.
+
+</p>
+
+<p>
+
+St. Marks Findlay UMC serves a community
+characterized by strong family relationships,
+educational attainment, community stability,
+and increasing retirement-age populations.
+
+</p>
+
+<p>
+
+Epworth Toledo UMC serves a community
+where school-aged children and middle-life
+adults are becoming larger shares of the
+population while household structures
+continue changing.
+
+</p>
+
+<p>
+
+Both communities demonstrate opportunities
+for family discipleship, leadership development,
+intergenerational relationships,
+and meaningful community engagement.
+
+</p>
+
+<p>
+
+The district's strongest opportunities may
+emerge through helping congregations respond
+to their unique community realities while
+exploring how shared learning, mentoring,
+and ministry partnerships can strengthen
+their collective witness.
 
 </p>
 
 </div>
 
 </section>
+
+
+<!-- DISTRICT SNAPSHOT -->
 
 <section class="section">
 
@@ -181,17 +295,17 @@ While additional district profiles may be added in the future, <strong>St. Marks
 
 <div class="metric">
 
-<div class="metric-number">1</div>
+<div class="metric-number">2</div>
 
-Profile Completed
+Churches Profiled
 
 </div>
 
 <div class="metric">
 
-<div class="metric-number">Family Life</div>
+<div class="metric-number">Families</div>
 
-Primary Theme
+Shared Ministry Opportunity
 
 </div>
 
@@ -199,37 +313,202 @@ Primary Theme
 
 <div class="metric-number">65+</div>
 
-Fastest Growing Age Group
+Growing Population Segment
 
 </div>
 
 <div class="metric">
 
-<div class="metric-number">Strong</div>
+<div class="metric-number">Diverse</div>
 
-Community Stability
+Community Contexts
+
+</div>
 
 </div>
 
-</div>
+<p class="source-note">
+
+These figures describe congregations and
+community contexts represented in the
+Multiply Ohio Showcase, not the total
+number of churches in the district.
+
+</p>
 
 </section>
+
+
+<!-- MINISTRY CONTEXTS -->
 
 <section class="section">
 
-<h2 class="section-title">Ministry Context Represented</h2>
+<h2 class="section-title">Ministry Contexts Represented</h2>
 
 <div class="grid">
 
+
+<!-- SMALL CITY COMMUNITY -->
+
 <div class="card accent-card">
 
-<h3>Small City Community</h3>
+<h3>Established Small-City Community</h3>
 
 <p>
 
-Represented by <strong>St. Marks UMC</strong>.
+Represented by St. Marks Findlay UMC.
 
-The Findlay area demonstrates strong family households, educational attainment, increasing household income, and growing retirement-age populations.
+</p>
+
+<p>
+
+The Findlay community demonstrates
+strong family households,
+educational attainment,
+increasing household income,
+and a growing retirement-age population.
+
+</p>
+
+<p>
+
+These characteristics create opportunities
+for family discipleship,
+leadership development,
+mentoring relationships,
+and long-term community engagement.
+
+</p>
+
+<p>
+
+The community's established relationships
+and local institutions provide opportunities
+for churches to strengthen connections
+through hospitality, service,
+and spiritual formation.
+
+</p>
+
+</div>
+
+
+<!-- URBAN AND SUBURBAN COMMUNITY -->
+
+<div class="card accent-card">
+
+<h3>Established Urban & Suburban Community</h3>
+
+<p>
+
+Represented by Epworth Toledo UMC.
+
+</p>
+
+<p>
+
+The surrounding community is experiencing
+modest population decline while undergoing
+important changes in age distribution
+and household structures.
+
+</p>
+
+<p>
+
+School-aged children and adults ages 35–54
+are becoming larger shares of the population.
+
+</p>
+
+<p>
+
+Single-parent households are also becoming
+more common, creating opportunities
+for family support, childcare connections,
+mentoring, and practical community care.
+
+</p>
+
+<p>
+
+The congregation's existing ministries
+for children, youth, families,
+healing, and discipleship provide
+natural connections with these
+community realities.
+
+</p>
+
+</div>
+
+
+<!-- FAMILY COMMUNITIES -->
+
+<div class="card accent-card">
+
+<h3>Family & Intergenerational Communities</h3>
+
+<p>
+
+Both congregations serve communities
+where families remain important
+and retirement-age adults represent
+a significant population segment.
+
+</p>
+
+<p>
+
+Although household structures and
+family circumstances differ,
+both contexts create opportunities
+for relationships across generations.
+
+</p>
+
+<p>
+
+Children, youth, parents,
+working adults, and older adults
+may benefit from shared discipleship,
+mentoring, and community support.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY CONNECTIONS -->
+
+<div class="card accent-card">
+
+<h3>Community-Centered Ministry</h3>
+
+<p>
+
+Both churches serve communities
+where relationships with schools,
+families, local organizations,
+and community partners may create
+meaningful opportunities for ministry.
+
+</p>
+
+<p>
+
+The specific approaches will differ
+based on local needs and existing
+congregational strengths.
+
+</p>
+
+<p>
+
+These contexts invite churches
+to connect worship and discipleship
+with practical expressions of care,
+hospitality, and service.
 
 </p>
 
@@ -238,56 +517,253 @@ The Findlay area demonstrates strong family households, educational attainment, 
 </div>
 
 </section>
+
+
+<!-- DISTRICT-WIDE MINISTRY OPPORTUNITIES -->
 
 <section class="section">
 
-<h2 class="section-title">Key Community Opportunities</h2>
+<h2 class="section-title">District-Wide Ministry Opportunities</h2>
 
 <div class="grid">
 
+
+<!-- FAMILY DISCIPLESHIP -->
+
 <div class="card accent-card">
 
-<h3>Family Discipleship</h3>
+<h3>Family & Next-Generation Discipleship</h3>
 
 <p>
 
-Strong family households and high family stability create significant opportunities for family-focused discipleship and community life.
+Family discipleship represents an important
+opportunity across both ministry settings.
+
+</p>
+
+<p>
+
+The Findlay community demonstrates
+strong family stability, while
+Epworth's surrounding community
+includes a growing share of school-aged
+children and changing household structures.
+
+</p>
+
+<p>
+
+These realities create opportunities
+for children and youth ministry,
+parenting support,
+family faith formation,
+and relationships with schools.
+
+</p>
+
+<p>
+
+Churches may also explore ways
+to support parents and caregivers
+across different household structures
+and life circumstances.
 
 </p>
 
 </div>
 
+
+<!-- INTERGENERATIONAL MINISTRY -->
+
 <div class="card accent-card">
 
-<h3>Leadership Development</h3>
+<h3>Intergenerational Ministry & Senior Adult Engagement</h3>
 
 <p>
 
-Educational attainment and professional leadership capacity remain above state averages.
+Retirement-age adults represent
+an important demographic trend
+in both communities.
+
+</p>
+
+<p>
+
+This creates opportunities to connect
+older adults with children,
+youth, families, and emerging leaders.
+
+</p>
+
+<p>
+
+Mentoring, caregiving,
+purposeful retirement,
+shared service,
+and spiritual formation
+can strengthen relationships
+across generations.
+
+</p>
+
+<p>
+
+These ministries may also help
+older adults discover continued
+purpose and meaningful opportunities
+for leadership and service.
 
 </p>
 
 </div>
 
+
+<!-- LEADERSHIP DEVELOPMENT -->
+
 <div class="card accent-card">
 
-<h3>Intergenerational Ministry</h3>
+<h3>Leadership Development & Faith in Everyday Life</h3>
 
 <p>
 
-Retirement-age adults represent one of the strongest demographic growth trends in the area.
+Educational attainment and professional
+experience create opportunities
+for leadership development
+within both communities.
+
+</p>
+
+<p>
+
+Churches may help people connect
+faith with vocation,
+community leadership,
+mentoring, and practical service.
+
+</p>
+
+<p>
+
+Developing leaders across different
+generations can strengthen
+congregational ministry while
+creating opportunities for
+broader community engagement.
 
 </p>
 
 </div>
 
+
+<!-- COMMUNITY CARE -->
+
 <div class="card accent-card">
 
-<h3>Community Engagement</h3>
+<h3>Community Care & Family Support</h3>
 
 <p>
 
-Residents continue demonstrating strong involvement in schools, civic organizations, volunteerism, and community life.
+Changing family structures,
+life transitions,
+and different economic circumstances
+create opportunities for compassionate
+and relationship-centered ministry.
+
+</p>
+
+<p>
+
+Epworth's healing and care ministries
+provide one example of how churches
+can respond to emotional,
+spiritual, and practical needs.
+
+</p>
+
+<p>
+
+Family support, caregiving,
+prayer, counseling connections,
+and community partnerships
+may provide meaningful opportunities
+throughout the district.
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY ENGAGEMENT -->
+
+<div class="card accent-card">
+
+<h3>Community Engagement & Partnerships</h3>
+
+<p>
+
+Both congregations have opportunities
+to strengthen relationships with
+schools, community organizations,
+local businesses, and service providers.
+
+</p>
+
+<p>
+
+These partnerships may help churches
+identify community needs,
+develop shared initiatives,
+and connect discipleship
+with practical service.
+
+</p>
+
+<p>
+
+The most meaningful opportunities
+will emerge through listening
+to neighbors and building
+relationships with people
+already serving the community.
+
+</p>
+
+</div>
+
+
+<!-- SHARED LEARNING -->
+
+<div class="card accent-card">
+
+<h3>Collaborative Ministry & Shared Learning</h3>
+
+<p>
+
+Although St. Marks Findlay UMC
+and Epworth Toledo UMC serve
+different community contexts,
+their experiences may offer
+valuable opportunities for learning.
+
+</p>
+
+<p>
+
+Churches may discover shared interests
+in family discipleship,
+leadership development,
+intergenerational ministry,
+and community care.
+
+</p>
+
+<p>
+
+Sharing ministry experiences,
+resources, and ideas can help
+congregations explore approaches
+that may be adapted to
+their own mission fields.
 
 </p>
 
@@ -296,6 +772,9 @@ Residents continue demonstrating strong involvement in schools, civic organizati
 </div>
 
 </section>
+
+
+<!-- EMERGING TRENDS -->
 
 <section class="section">
 
@@ -303,49 +782,202 @@ Residents continue demonstrating strong involvement in schools, civic organizati
 
 <div class="grid">
 
+
+<!-- RETIREMENT GROWTH -->
+
 <div class="card accent-card">
 
-<h3>Retirement Growth</h3>
+<h3>Growing Retirement-Age Populations</h3>
 
 <p>
 
-Adults age 65 and older now represent more than 20% of residents and continue increasing as a percentage of the community. 【1-2fdaf1】
+Both community profiles demonstrate
+an increasing share of adults
+age 65 and older.
+
+</p>
+
+<p>
+
+This creates opportunities for
+senior adult engagement,
+mentoring, caregiving,
+and relationships across generations.
 
 </p>
 
 </div>
 
+
+<!-- CHANGING FAMILY STRUCTURES -->
+
 <div class="card accent-card">
 
-<h3>Educational Attainment</h3>
+<h3>Changing Family Structures</h3>
 
 <p>
 
-Associate, bachelor's, and graduate educational attainment continue exceeding state averages. 【1-2fdaf1】
+Family households remain important
+throughout both communities,
+but household structures and
+parenting realities differ.
+
+</p>
+
+<p>
+
+Epworth's study area demonstrates
+a growing share of single-parent
+households, while the Findlay
+community maintains a stronger
+concentration of married-couple families.
+
+</p>
+
+<p>
+
+These differences suggest the
+importance of developing family
+ministries that respond to
+local circumstances.
 
 </p>
 
 </div>
 
+
+<!-- SCHOOL-AGED CHILDREN -->
+
 <div class="card accent-card">
 
-<h3>Family Stability</h3>
+<h3>Children & Youth Ministry Opportunities</h3>
 
 <p>
 
-Married-couple households remain significantly above state averages and continue serving as a defining feature of the community. 【1-2fdaf1】
+Epworth's surrounding community
+shows an increasing share of
+school-aged children.
+
+</p>
+
+<p>
+
+The Findlay community also provides
+opportunities for family discipleship
+and relationships with children
+and younger generations.
+
+</p>
+
+<p>
+
+These trends invite churches
+to explore mentoring,
+faith formation,
+and partnerships with schools
+and family-serving organizations.
 
 </p>
 
 </div>
 
+
+<!-- EDUCATIONAL ATTAINMENT -->
+
 <div class="card accent-card">
 
-<h3>Income Growth</h3>
+<h3>Educational Attainment & Leadership Capacity</h3>
 
 <p>
 
-Households earning more than $100,000 annually continue increasing sharply across the study area. 【1-2fdaf1】
+Both communities demonstrate
+educational attainment that
+can support leadership development
+and adult discipleship.
+
+</p>
+
+<p>
+
+These strengths may create
+opportunities for mentoring,
+vocational faith conversations,
+community partnerships,
+and developing future
+congregational leaders.
+
+</p>
+
+</div>
+
+
+<!-- INCOME GROWTH -->
+
+<div class="card accent-card">
+
+<h3>Increasing Household Income</h3>
+
+<p>
+
+Both study areas demonstrate
+projected increases in
+household income.
+
+</p>
+
+<p>
+
+However, economic resources
+are not distributed equally
+among all households.
+
+</p>
+
+<p>
+
+Churches may explore how generosity,
+stewardship, volunteer skills,
+and community partnerships
+can strengthen local ministry
+while remaining attentive
+to households facing
+financial challenges.
+
+</p>
+
+</div>
+
+
+<!-- DIFFERENT POPULATION PATTERNS -->
+
+<div class="card accent-card">
+
+<h3>Different Community Growth Patterns</h3>
+
+<p>
+
+The two communities demonstrate
+different patterns of population
+and household change.
+
+</p>
+
+<p>
+
+These differences reinforce
+the importance of understanding
+each congregation's particular
+mission field.
+
+</p>
+
+<p>
+
+Effective ministry planning
+should respond to local
+demographic realities rather
+than assuming one strategy
+will fit every church.
 
 </p>
 
@@ -354,6 +986,9 @@ Households earning more than $100,000 annually continue increasing sharply acros
 </div>
 
 </section>
+
+
+<!-- QUESTIONS WORTH EXPLORING -->
 
 <section class="section">
 
@@ -361,17 +996,35 @@ Households earning more than $100,000 annually continue increasing sharply acros
 
 <div class="grid">
 
+
+<!-- FAMILY DISCIPLESHIP -->
+
 <div class="card accent-card">
 
 <h3>How Can Families Grow in Faith Together?</h3>
 
 <p>
 
-What discipleship pathways best support family life and spiritual formation?
+What discipleship pathways
+best support children,
+youth, parents,
+and caregivers?
+
+</p>
+
+<p>
+
+How might churches strengthen
+family relationships while
+responding to different
+household structures?
 
 </p>
 
 </div>
+
+
+<!-- SENIOR ADULTS -->
 
 <div class="card accent-card">
 
@@ -379,11 +1032,80 @@ What discipleship pathways best support family life and spiritual formation?
 
 <p>
 
-What opportunities exist for mentoring, leadership, service, and legacy-building?
+What opportunities exist
+for mentoring, leadership,
+service, caregiving,
+and legacy-building?
+
+</p>
+
+<p>
+
+How might older adults
+become intentional partners
+in developing younger generations?
 
 </p>
 
 </div>
+
+
+<!-- COMMUNITY CARE -->
+
+<div class="card accent-card">
+
+<h3>How Can We Strengthen Community Care?</h3>
+
+<p>
+
+What opportunities exist
+to provide emotional,
+spiritual, and practical
+support for people navigating
+life transitions?
+
+</p>
+
+<p>
+
+How might congregations
+strengthen relationships
+with community organizations
+already responding to
+these needs?
+
+</p>
+
+</div>
+
+
+<!-- LEADERSHIP DEVELOPMENT -->
+
+<div class="card accent-card">
+
+<h3>How Can We Develop Leaders?</h3>
+
+<p>
+
+How might churches help
+emerging leaders connect
+faith, vocation,
+and community influence?
+
+</p>
+
+<p>
+
+What opportunities exist
+for mentoring and leadership
+development across generations?
+
+</p>
+
+</div>
+
+
+<!-- COMMUNITY RELATIONSHIPS -->
 
 <div class="card accent-card">
 
@@ -391,19 +1113,101 @@ What opportunities exist for mentoring, leadership, service, and legacy-building
 
 <p>
 
-Where are opportunities to strengthen local connections through hospitality and service?
+Where are opportunities
+to strengthen local connections
+through hospitality,
+service, and shared ministry?
+
+</p>
+
+<p>
+
+How can churches become
+more attentive to the
+experiences and needs
+of their neighbors?
 
 </p>
 
 </div>
 
+
+<!-- COLLABORATION -->
+
 <div class="card accent-card">
 
-<h3>How Can Leaders Be Developed?</h3>
+<h3>How Can Churches Learn From One Another?</h3>
 
 <p>
 
-How might churches help emerging leaders connect faith, vocation, and community influence?
+What ministry experiences,
+resources, and ideas
+might congregations share?
+
+</p>
+
+<p>
+
+How might collaboration
+help churches respond
+to opportunities that
+would be difficult
+to address individually?
+
+</p>
+
+</div>
+
+
+<!-- STORIES -->
+
+<div class="card accent-card">
+
+<h3>What Stories Need to Be Told?</h3>
+
+<p>
+
+How are lives being transformed
+through worship,
+discipleship,
+care ministries,
+and community engagement?
+
+</p>
+
+<p>
+
+What stories might help
+neighbors better understand
+the ways these congregations
+are serving their communities?
+
+</p>
+
+</div>
+
+
+<!-- DISCERNMENT -->
+
+<div class="card accent-card">
+
+<h3>Where Is God Already at Work?</h3>
+
+<p>
+
+How can churches strengthen
+existing ministry relationships
+while remaining attentive
+to changing community realities?
+
+</p>
+
+<p>
+
+What new opportunities
+might emerge through prayer,
+listening, and collaboration
+with neighbors?
 
 </p>
 
@@ -412,6 +1216,61 @@ How might churches help emerging leaders connect faith, vocation, and community 
 </div>
 
 </section>
+
+
+<!-- DISTRICT LEADERSHIP REFLECTION -->
+
+<section class="section">
+
+<div class="card reflection">
+
+<h2>District Leadership Reflection</h2>
+
+<p>
+
+<strong>
+
+How might the Maumee River District
+build on the strengths of its
+congregations to deepen discipleship,
+strengthen families,
+connect generations,
+develop leaders,
+and expand meaningful community
+relationships throughout Northwest Ohio?
+
+</strong>
+
+</p>
+
+<p>
+
+The communities represented
+in this showcase remind us
+that faithful ministry
+does not look identical
+in every setting.
+
+</p>
+
+<p>
+
+The greatest opportunities
+may emerge when congregations
+recognize their unique contexts,
+listen carefully to their neighbors,
+and discover where shared learning
+and collaboration can strengthen
+their collective witness.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CHURCH PROFILES -->
 
 <section class="section">
 
@@ -421,13 +1280,24 @@ How might churches help emerging leaders connect faith, vocation, and community 
 
 <p>
 
-Explore the completed profile currently available for the district.
+Explore the detailed community profiles,
+demographic insights,
+ministry opportunities,
+and website reviews
+for congregations represented
+throughout the district.
 
 </p>
 
+<a class="button" href="epworth-toledo.html">
+
+Epworth Toledo UMC
+
+</a>
+
 <a class="button" href="st-marks-findlay.html">
 
-St. Marks UMC
+St. Marks Findlay UMC
 
 </a>
 
@@ -435,7 +1305,91 @@ St. Marks UMC
 
 </section>
 
+
+<!-- SOURCES AND INTERPRETATION -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Sources & Interpretation</h2>
+
+<p>
+
+This district overview draws from
+the individual Church & Community
+Insight Profiles represented
+in the Multiply Ohio Showcase.
+
+</p>
+
+<p>
+
+Demographic information was obtained
+through MissionInsite ExecutiveInsite reports.
+
+Website observations and ministry
+descriptions were developed from
+publicly available church websites
+and digital information.
+
+</p>
+
+<p>
+
+The district-wide observations
+are interpretations of patterns
+emerging across these two profiles.
+
+They are not evaluations
+of congregational effectiveness
+or rankings of churches.
+
+</p>
+
+<p>
+
+Because only two congregations
+are currently represented,
+these findings should not be
+interpreted as a comprehensive
+demographic assessment
+of the entire district.
+
+</p>
+
+<p>
+
+The purpose of these insights
+is to encourage curiosity,
+conversation,
+collaboration,
+and prayerful discernment.
+
+</p>
+
+<p>
+
+Demographic information can help
+churches better understand
+their communities,
+but it does not replace
+relationships with neighbors,
+time with Jesus,
+or discernment of where
+God is already at work.
+
+</p>
+
 </div>
+
+</section>
+
+
+</div>
+
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -448,4 +1402,5 @@ Maumee River District
 </footer>
 
 </body>
+
 </html>
